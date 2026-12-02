@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-23",
- "ultima_data": "2026-11-30",
+ "ultima_data": "2026-12-01",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -13,67 +13,67 @@
    "costo_eur": 400.0,
    "data": "2026-11-24",
    "prezzo_eur": 14240.0,
-   "var_giorno": 0.017142857142857126,
-   "percentile": 0.9997759856630825,
+   "var_giorno": 0.0,
+   "percentile": 0.9998236331569665,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "PAGP": {
    "nome": "Plains GP Holdings, L.P. Class A Units representing Limited ",
    "q": 16.99096896788653,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 23.43307769318952,
-   "var_giorno": 0.004731458437412295,
-   "percentile": null,
-   "assente": 1,
+   "prezzo_eur": 23.908995969665032,
+   "var_giorno": 0.02030967859650068,
+   "percentile": 0.9978835978835979,
+   "assente": 0,
    "isin": "US72651A2078",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.33562765005629,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 14.396433467815358,
-   "var_giorno": -0.0008884272500586654,
-   "percentile": 0.9991039426523297,
+   "prezzo_eur": 14.481390289208354,
+   "var_giorno": 0.0059012408582255205,
+   "percentile": 0.9992945326278659,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": ""
+   "risultati": "2027-02-24"
   },
   "MPC": {
    "nome": "Marathon Petroleum Corporation Common Stock",
    "q": 1.219928213237966,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 339.916824819882,
-   "var_giorno": 0.036579160408728884,
-   "percentile": 0.9955197132616488,
+   "prezzo_eur": 349.0419177182481,
+   "var_giorno": 0.026845075712864208,
+   "percentile": 0.9961199294532628,
    "assente": 0,
    "isin": "US56585A1025",
-   "risultati": ""
+   "risultati": "2027-02-02"
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.017796732511133,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 39.3569582944356,
-   "var_giorno": -0.0093377539526186,
-   "percentile": null,
-   "assente": 1,
+   "prezzo_eur": 38.97846069990731,
+   "var_giorno": -0.009617043870532194,
+   "percentile": 0.9989417989417989,
+   "assente": 0,
    "isin": "US20603L1026",
-   "risultati": ""
+   "risultati": "2027-02-25"
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.736721761561038,
-  "valore": 2024.5291585755003
+  "valore": 2045.1444657867323
  },
- "valore": 2012.8846010329296,
+ "valore": 2030.6335080451117,
  "nota": "",
- "valore_prec": 1993.494608188002
+ "valore_prec": 2012.8846010329296
 }

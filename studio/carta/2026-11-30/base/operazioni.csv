@@ -1,0 +1,6 @@
+data,tipo,ticker,quantita,prezzo_eur,importo_eur,costo_eur,imposta_eur,guadagno_eur
+2026-12-01,compra,RNG,6.1402,64.6884,400.0,2.8,0.0,0.0
+2026-12-01,compra,SPM.MI,78.5291,5.058,400.0,2.8,0.0,0.0
+2026-12-01,compra,REP.MC,13.8253,28.73,400.0,2.8,0.0,0.0
+2026-12-01,compra,DHER.DE,10.7351,37.0,400.0,2.8,0.0,0.0
+2026-12-01,compra,LOTB.BR,0.0279,14240.0,400.0,2.8,0.0,0.0

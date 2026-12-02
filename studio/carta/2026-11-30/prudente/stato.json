@@ -1,56 +1,79 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-11-30",
- "cassa": 2000.0,
+ "ultima_data": "2026-12-01",
+ "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
- "costi": 0.0,
+ "costi": 14.0,
  "tasse": 0.0,
- "posizioni": {},
- "ordini": [
-  {
-   "tipo": "compra",
-   "ticker": "WCCB",
+ "posizioni": {
+  "WCCB": {
    "nome": "West Coast Community Bancorp Common Stock",
-   "percentile": 0.9997759856630825,
+   "q": 7.098031091661097,
+   "costo_eur": 400.0,
+   "data": "2026-12-01",
+   "prezzo_eur": 55.95918006989828,
+   "var_giorno": 0.0,
+   "percentile": 0.9998236331569665,
+   "assente": 0,
    "isin": "US9521701089",
    "risultati": ""
   },
-  {
-   "tipo": "compra",
-   "ticker": "LOTB.BR",
+  "LOTB.BR": {
    "nome": "Lotus Bakeries",
-   "percentile": 0.9997759856630825,
+   "q": 0.027893258426966293,
+   "costo_eur": 400.0,
+   "data": "2026-12-01",
+   "prezzo_eur": 14240.0,
+   "var_giorno": 0.0,
+   "percentile": 0.9998236331569665,
+   "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
-  {
-   "tipo": "compra",
-   "ticker": "CLDT",
+  "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
-   "percentile": 0.9991039426523297,
+   "q": 27.42830571288425,
+   "costo_eur": 400.0,
+   "data": "2026-12-01",
+   "prezzo_eur": 14.481390289208354,
+   "var_giorno": 0.0,
+   "percentile": 0.9992945326278659,
+   "assente": 0,
    "isin": "US16208T1025",
-   "risultati": ""
+   "risultati": "2027-02-24"
   },
-  {
-   "tipo": "compra",
-   "ticker": "RPRX",
+  "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
-   "percentile": 0.9977598566308243,
+   "q": 6.192981166381347,
+   "costo_eur": 400.0,
+   "data": "2026-12-01",
+   "prezzo_eur": 64.1371238388716,
+   "var_giorno": 0.0,
+   "percentile": 0.9985890652557319,
+   "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": ""
+   "risultati": "2027-02-10"
   },
-  {
-   "tipo": "compra",
-   "ticker": "PAA",
+  "PAA": {
    "nome": "Plains All American Pipeline, L.P. Common Units representing",
-   "percentile": 0.996415770609319,
+   "q": 17.92164549222443,
+   "costo_eur": 400.0,
+   "data": "2026-12-01",
+   "prezzo_eur": 22.163143455344603,
+   "var_giorno": 0.0,
+   "percentile": 0.9957671957671957,
+   "assente": 0,
    "isin": "US7265031051",
-   "risultati": ""
+   "risultati": "2027-02-05"
   }
- ],
- "rif": null,
- "valore": 2000.0,
+ },
+ "ordini": [],
+ "rif": {
+  "q": 15.343181725053213,
+  "valore": 1994.0
+ },
+ "valore": 1986.0,
  "nota": "",
  "valore_prec": 2000.0
 }
