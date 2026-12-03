@@ -1,0 +1,6 @@
+data,tipo,ticker,quantita,prezzo_eur,importo_eur,costo_eur,imposta_eur,guadagno_eur
+2026-12-03,compra,LOTB.BR,0.0271,14640.0,400.0,2.8,0.0,0.0
+2026-12-03,compra,CLDT,27.1495,14.6301,400.0,2.8,0.0,0.0
+2026-12-03,compra,CON,10.0228,39.6297,400.0,2.8,0.0,0.0
+2026-12-03,compra,RPRX,5.9444,66.8197,400.0,2.8,0.0,0.0
+2026-12-03,compra,PAGP,16.5809,23.9553,400.0,2.8,0.0,0.0

@@ -1,8 +1,8 @@
-## VERDETTO DI OGGI (02/12/2026): BUY
+## VERDETTO DI OGGI (03/12/2026): BUY
 
 occasione ordinaria: una tranche più grande del solito.
 
-Lettura al 02/12/2026: S&P 500 7,422 (-5.1% dal massimo di 1 anno, MM200 7,371), VIX 18.5, spread HY 3.51 (+0.80 in 60 gg), HYG -2.4% in 60 gg, curva 10a-3m +0.61, sussidi +0% dal minimo, EPU al 97° percentile, GPR al 49°
+Lettura al 03/12/2026: S&P 500 7,406 (-5.3% dal massimo di 1 anno, MM200 7,374), VIX 18.5, spread HY 3.48 (+0.78 in 60 gg), HYG -2.0% in 60 gg, curva 10a-3m +0.74, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 68°
   - Tendenza (prezzo vs media 200 giorni): **sopra MM200**
   - Momentum 12 mesi: **12 mesi positivi**
   - Paura (VIX): **VIX < 20**
@@ -13,7 +13,7 @@ Lettura al 02/12/2026: S&P 500 7,422 (-5.1% dal massimo di 1 anno, MM200 7,371),
   - Curva dei tassi (10 anni - 3 mesi): **curva normale**
   - Lavoro (sussidi settimanali vs minimo 1 anno): **sussidi vicini ai minimi**
   - Incertezza politica (EPU, 30 gg): **EPU estremo (top 10%)**
-  - Rischio geopolitico (GPR, 30 gg): **GPR basso**
+  - Rischio geopolitico (GPR, 30 gg): **GPR alto**
   - Distanza dal massimo di 1 anno: **5-10% sotto**
   - **VERDE (5-6)**, 5 condizioni favorevoli su 6
 
@@ -30,10 +30,10 @@ Lettura al 02/12/2026: S&P 500 7,422 (-5.1% dal massimo di 1 anno, MM200 7,371),
 
 | politica | versato_€ | valore_finale_€ | moltiplicatore | peggior_calo_% | liquidità_rimasta_€ |
 |---|---|---|---|---|---|
-| ogni mese tutto subito | 444.000.0 | 3.059.671.2 | 6.9 | -50.4 | 0.0 |
-| frena su WAIT (0,5), accelera su BUY (1,5) e STRONG BUY (3), zero su SMALL SELL | 444.000.0 | 2.619.112.8 | 5.9 | -43.8 | 67.500.0 |
-| tranche normale su WAIT, zero su SMALL SELL, la cassa accumulata va su BUY (2) e STRONG BUY (tutta) | 444.000.0 | 3.030.046.0 | 6.8 | -50.2 | 0.0 |
-| tranche normale sempre, STRONG BUY spende anche la cassa (solo accelerazione) | 444.000.0 | 3.059.671.2 | 6.9 | -50.4 | 0.0 |
+| ogni mese tutto subito | 444.000.0 | 3.053.069.2 | 6.9 | -50.4 | 0.0 |
+| frena su WAIT (0,5), accelera su BUY (1,5) e STRONG BUY (3), zero su SMALL SELL | 444.000.0 | 2.613.608.5 | 5.9 | -43.8 | 67.500.0 |
+| tranche normale su WAIT, zero su SMALL SELL, la cassa accumulata va su BUY (2) e STRONG BUY (tutta) | 444.000.0 | 3.023.508.0 | 6.8 | -50.2 | 0.0 |
+| tranche normale sempre, STRONG BUY spende anche la cassa (solo accelerazione) | 444.000.0 | 3.053.069.2 | 6.9 | -50.4 | 0.0 |
 
 Pesi: WAIT 0,5 · BUY 1,5 · STRONG BUY 3 · SMALL SELL 0 (la liquidità non usata si accumula per i verdetti dopo).
 
@@ -42,7 +42,6 @@ Pesi: WAIT 0,5 · BUY 1,5 · STRONG BUY 3 · SMALL SELL 0 (la liquidità non usa
 
 | data | SP | VIX | dal_massimo_% | HYG_60gg_% | verdetto |
 |---|---|---|---|---|---|
-| 2026-09-10 00:00:00 | 7.591.7 | 17.8 | -2.7 | -0.3 | WAIT |
 | 2026-09-11 00:00:00 | 7.657.0 | 15.8 | -1.8 | 0.1 | WAIT |
 | 2026-09-14 00:00:00 | 7.620.0 | 17.1 | -2.3 | -0.4 | WAIT |
 | 2026-09-15 00:00:00 | 7.585.7 | 17.2 | -2.7 | -0.5 | WAIT |
@@ -101,4 +100,5 @@ Pesi: WAIT 0,5 · BUY 1,5 · STRONG BUY 3 · SMALL SELL 0 (la liquidità non usa
 | 2026-11-27 00:00:00 | 7.297.5 | 23.8 | -6.7 | -2.3 | BUY |
 | 2026-11-30 00:00:00 | 7.344.7 | 22.0 | -6.1 | -2.3 | BUY |
 | 2026-12-01 00:00:00 | 7.404.2 | 19.3 | -5.3 | -2.7 | BUY |
-| 2026-12-02 00:00:00 | 7.422.0 | 18.5 | -5.1 | -2.4 | BUY |
+| 2026-12-02 00:00:00 | 7.401.3 | 18.4 | -5.3 | -2.4 | BUY |
+| 2026-12-03 00:00:00 | 7.406.0 | 18.5 | -5.3 | -2.0 | BUY |

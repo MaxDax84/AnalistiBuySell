@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-01",
+ "ultima_data": "2026-12-03",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,9 +12,9 @@
    "q": 7.098031091661097,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 55.95918006989828,
-   "var_giorno": 0.0,
-   "percentile": 0.9998236331569665,
+   "prezzo_eur": 54.92520901239063,
+   "var_giorno": -0.018477237447298567,
+   "percentile": 0.9998252359314925,
    "assente": 0,
    "isin": "US9521701089",
    "risultati": ""
@@ -24,9 +24,9 @@
    "q": 0.027893258426966293,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 14240.0,
-   "var_giorno": 0.0,
-   "percentile": 0.9998236331569665,
+   "prezzo_eur": 14640.0,
+   "var_giorno": 0.028089887640449396,
+   "percentile": 0.9998252359314925,
    "assente": 0,
    "isin": "BE0003604155",
    "risultati": "2027-02-05"
@@ -36,9 +36,9 @@
    "q": 27.42830571288425,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 14.481390289208354,
-   "var_giorno": 0.0,
-   "percentile": 0.9992945326278659,
+   "prezzo_eur": 14.630086656754749,
+   "var_giorno": 0.010268100270538483,
+   "percentile": 0.998951415588955,
    "assente": 0,
    "isin": "US16208T1025",
    "risultati": "2027-02-24"
@@ -48,9 +48,9 @@
    "q": 6.192981166381347,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 64.1371238388716,
-   "var_giorno": 0.0,
-   "percentile": 0.9985890652557319,
+   "prezzo_eur": 66.81966614205847,
+   "var_giorno": 0.04182511067889605,
+   "percentile": 0.9986018874519399,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
    "risultati": "2027-02-10"
@@ -60,9 +60,9 @@
    "q": 17.92164549222443,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 22.163143455344603,
-   "var_giorno": 0.0,
-   "percentile": 0.9957671957671957,
+   "prezzo_eur": 22.254737035778206,
+   "var_giorno": 0.004132698081305675,
+   "percentile": 0.9926599091226844,
    "assente": 0,
    "isin": "US7265031051",
    "risultati": "2027-02-05"
@@ -71,9 +71,9 @@
  "ordini": [],
  "rif": {
   "q": 15.343181725053213,
-  "valore": 1994.0
+  "valore": 2008.882670884398
  },
- "valore": 1986.0,
+ "valore": 2012.1510757237295,
  "nota": "",
- "valore_prec": 2000.0
+ "valore_prec": 1986.0
 }
