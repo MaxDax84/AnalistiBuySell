@@ -1,12 +1,12 @@
-## VERDETTO DI OGGI (03/12/2026): BUY
+## VERDETTO DI OGGI (04/12/2026): BUY
 
 occasione ordinaria: una tranche più grande del solito.
 
-Lettura al 03/12/2026: S&P 500 7,406 (-5.3% dal massimo di 1 anno, MM200 7,374), VIX 18.5, spread HY 3.48 (+0.78 in 60 gg), HYG -2.0% in 60 gg, curva 10a-3m +0.74, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 68°
+Lettura al 04/12/2026: S&P 500 7,406 (-5.3% dal massimo di 1 anno, MM200 7,376), VIX 20.5, spread HY 3.48 (+0.83 in 60 gg), HYG -1.9% in 60 gg, curva 10a-3m +0.74, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 68°
   - Tendenza (prezzo vs media 200 giorni): **sopra MM200**
   - Momentum 12 mesi: **12 mesi positivi**
-  - Paura (VIX): **VIX < 20**
-  - Sentiment: struttura a termine del VIX (dal 2006): **normale (VIX sotto il VIX3M)**
+  - Paura (VIX): **VIX 20-30**
+  - Sentiment: struttura a termine del VIX (dal 2006): **inversione (VIX sopra il VIX3M)**
   - Sentiment: SKEW, costo della protezione (dal 2000): **SKEW medio**
   - Sentiment: VVIX, volatilità della volatilità (dal 2007): **VVIX < 90**
   - Credito (HYG, variazione 60 gg, dal 2007): **credito tranquillo**
@@ -42,7 +42,6 @@ Pesi: WAIT 0,5 · BUY 1,5 · STRONG BUY 3 · SMALL SELL 0 (la liquidità non usa
 
 | data | SP | VIX | dal_massimo_% | HYG_60gg_% | verdetto |
 |---|---|---|---|---|---|
-| 2026-09-11 00:00:00 | 7.657.0 | 15.8 | -1.8 | 0.1 | WAIT |
 | 2026-09-14 00:00:00 | 7.620.0 | 17.1 | -2.3 | -0.4 | WAIT |
 | 2026-09-15 00:00:00 | 7.585.7 | 17.2 | -2.7 | -0.5 | WAIT |
 | 2026-09-16 00:00:00 | 7.551.8 | 17.7 | -3.2 | -0.3 | WAIT |
@@ -102,3 +101,4 @@ Pesi: WAIT 0,5 · BUY 1,5 · STRONG BUY 3 · SMALL SELL 0 (la liquidità non usa
 | 2026-12-01 00:00:00 | 7.404.2 | 19.3 | -5.3 | -2.7 | BUY |
 | 2026-12-02 00:00:00 | 7.401.3 | 18.4 | -5.3 | -2.4 | BUY |
 | 2026-12-03 00:00:00 | 7.406.0 | 18.5 | -5.3 | -2.0 | BUY |
+| 2026-12-04 00:00:00 | 7.406.0 | 20.5 | -5.3 | -1.9 | BUY |
