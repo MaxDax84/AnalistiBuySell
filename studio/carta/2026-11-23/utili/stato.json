@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-23",
- "ultima_data": "2026-12-03",
+ "ultima_data": "2026-12-04",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,12 +12,12 @@
    "q": 17.088747932270856,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 23.955265261333658,
-   "var_giorno": 0.0019352252067519338,
-   "percentile": 0.9961551904928346,
+   "prezzo_eur": 23.878334779560667,
+   "var_giorno": -0.0032114226636080767,
+   "percentile": 0.9975507347795661,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
@@ -25,35 +25,35 @@
    "costo_eur": 400.0,
    "data": "2026-11-25",
    "prezzo_eur": 14640.0,
-   "var_giorno": 0.028089887640449396,
-   "percentile": 0.9998252359314925,
+   "var_giorno": 0.0,
+   "percentile": 0.9998250524842547,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.698554840670568,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 14.630086656754749,
-   "var_giorno": 0.010268100270538483,
-   "percentile": 0.998951415588955,
+   "prezzo_eur": 15.027999409529137,
+   "var_giorno": 0.027198249888060078,
+   "percentile": 0.9993002099370188,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.111966456223428,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 39.629698957155284,
-   "var_giorno": 0.01670764431314553,
-   "percentile": 0.9993009437259699,
+   "prezzo_eur": 41.13510196040516,
+   "var_giorno": 0.03798673830142918,
+   "percentile": 0.9989503149055283,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "EVK.DE": {
    "nome": "Evonik",
@@ -61,11 +61,11 @@
    "costo_eur": 400.0,
    "data": "2026-11-25",
    "prezzo_eur": 19.079999923706055,
-   "var_giorno": 0.01705755282089849,
-   "percentile": 0.9916113247116393,
+   "var_giorno": 0.0,
+   "percentile": 0.983554933519944,
    "assente": 0,
    "isin": "DE000EVNK013",
-   "risultati": "2027-03-04"
+   "risultati": ""
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 16.004495213180927,
   "valore": 2095.4684410413547
  },
- "valore": 2045.043545183535,
+ "valore": 2069.9730924486926,
  "nota": "",
- "valore_prec": 2015.2131023026318
+ "valore_prec": 2045.043545183535
 }

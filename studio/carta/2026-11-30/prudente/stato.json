@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-03",
+ "ultima_data": "2026-12-04",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,9 +12,9 @@
    "q": 7.098031091661097,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 54.92520901239063,
-   "var_giorno": -0.018477237447298567,
-   "percentile": 0.9998252359314925,
+   "prezzo_eur": 55.266044276274656,
+   "var_giorno": 0.00620544318378724,
+   "percentile": 0.9998250524842547,
    "assente": 0,
    "isin": "US9521701089",
    "risultati": ""
@@ -25,47 +25,47 @@
    "costo_eur": 400.0,
    "data": "2026-12-01",
    "prezzo_eur": 14640.0,
-   "var_giorno": 0.028089887640449396,
-   "percentile": 0.9998252359314925,
+   "var_giorno": 0.0,
+   "percentile": 0.9998250524842547,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.42830571288425,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 14.630086656754749,
-   "var_giorno": 0.010268100270538483,
-   "percentile": 0.998951415588955,
+   "prezzo_eur": 15.027999409529137,
+   "var_giorno": 0.027198249888060078,
+   "percentile": 0.9993002099370188,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 6.192981166381347,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 66.81966614205847,
-   "var_giorno": 0.04182511067889605,
-   "percentile": 0.9986018874519399,
+   "prezzo_eur": 67.28844733172986,
+   "var_giorno": 0.0070156170591269,
+   "percentile": 0.9986004198740378,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": "2027-02-10"
+   "risultati": ""
   },
   "PAA": {
    "nome": "Plains All American Pipeline, L.P. Common Units representing",
    "q": 17.92164549222443,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 22.254737035778206,
-   "var_giorno": 0.004132698081305675,
-   "percentile": 0.9926599091226844,
+   "prezzo_eur": 22.176702705306862,
+   "var_giorno": -0.0035064144027354693,
+   "percentile": 0.9919524142757172,
    "assente": 0,
    "isin": "US7265031051",
-   "risultati": "2027-02-05"
+   "risultati": ""
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.343181725053213,
   "valore": 2008.882670884398
  },
- "valore": 2012.1510757237295,
+ "valore": 2026.9890571259223,
  "nota": "",
- "valore_prec": 1986.0
+ "valore_prec": 2012.1510757237295
 }

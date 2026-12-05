@@ -6,20 +6,20 @@ Riferimento 'sempre investito': 1 mese +0.8% (positivo 64%), 3 mesi +2.4% (posit
 
 ## Lettura di oggi
 
-Lettura al 04/12/2026: S&P 500 7,406 (-5.3% dal massimo di 1 anno, MM200 7,376), VIX 20.5, spread HY 3.48 (+0.83 in 60 gg), HYG -1.9% in 60 gg, curva 10a-3m +0.74, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 68°
-  - Tendenza (prezzo vs media 200 giorni): **sopra MM200**
+Lettura al 04/12/2026: S&P 500 7,297 (-6.7% dal massimo di 1 anno, MM200 7,376), VIX 21.7, spread HY 3.48 (+0.83 in 60 gg), HYG -1.9% in 60 gg, curva 10a-3m +0.67, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 68°
+  - Tendenza (prezzo vs media 200 giorni): **sotto MM200**
   - Momentum 12 mesi: **12 mesi positivi**
   - Paura (VIX): **VIX 20-30**
-  - Sentiment: struttura a termine del VIX (dal 2006): **inversione (VIX sopra il VIX3M)**
+  - Sentiment: struttura a termine del VIX (dal 2006): **normale (VIX sotto il VIX3M)**
   - Sentiment: SKEW, costo della protezione (dal 2000): **SKEW medio**
-  - Sentiment: VVIX, volatilità della volatilità (dal 2007): **VVIX < 90**
+  - Sentiment: VVIX, volatilità della volatilità (dal 2007): **VVIX 90-110**
   - Credito (HYG, variazione 60 gg, dal 2007): **credito tranquillo**
   - Curva dei tassi (10 anni - 3 mesi): **curva normale**
   - Lavoro (sussidi settimanali vs minimo 1 anno): **sussidi vicini ai minimi**
   - Incertezza politica (EPU, 30 gg): **EPU estremo (top 10%)**
   - Rischio geopolitico (GPR, 30 gg): **GPR alto**
   - Distanza dal massimo di 1 anno: **5-10% sotto**
-  - **VERDE (5-6)**, 5 condizioni favorevoli su 6
+  - **GIALLO (3-4)**, 4 condizioni favorevoli su 6
 
 ## Cosa ha reso ogni condizione (1990-oggi)
 
@@ -68,14 +68,14 @@ Lettura al 04/12/2026: S&P 500 7,406 (-5.3% dal massimo di 1 anno, MM200 7,376),
 
 | regola | investito_% | rendimento_annuo_% | peggior_calo_% | peggior_anno_% | anni_meglio_del_sempre_investito | 10.000€_nel_1990 |
 |---|---|---|---|---|---|---|
-| sempre investito | 100.0 | 9.1 | -56.8 | -38.5 | 0/36 | 225.297.5 |
-| solo sopra la MM200 | 76.6 | 6.9 | -28.3 | -18.0 | 5/36 | 110.477.3 |
-| solo con 12 mesi positivi | 80.8 | 8.4 | -25.0 | -17.1 | 12/36 | 179.549.8 |
-| solo con VIX < 30 | 92.1 | 6.2 | -56.6 | -25.7 | 7/36 | 85.492.1 |
-| solo senza forte stress del credito | 97.7 | 8.7 | -49.1 | -23.4 | 4/36 | 202.875.3 |
-| solo semaforo VERDE o GIALLO | 92.3 | 7.9 | -47.2 | -28.6 | 12/36 | 151.676.1 |
-| solo semaforo VERDE | 76.6 | 6.9 | -24.8 | -18.4 | 7/36 | 111.225.9 |
-| sopra MM200 oppure > 20% sotto il massimo | 83.1 | 8.3 | -45.9 | -18.0 | 9/36 | 172.968.2 |
+| sempre investito | 100.0 | 9.0 | -56.8 | -38.5 | 0/36 | 221.984.4 |
+| solo sopra la MM200 | 76.6 | 6.9 | -28.3 | -18.0 | 5/36 | 108.852.6 |
+| solo con 12 mesi positivi | 80.8 | 8.3 | -25.0 | -17.1 | 12/36 | 176.909.4 |
+| solo con VIX < 30 | 92.1 | 6.1 | -56.6 | -25.7 | 7/36 | 84.234.8 |
+| solo senza forte stress del credito | 97.7 | 8.7 | -49.1 | -23.4 | 4/36 | 199.891.8 |
+| solo semaforo VERDE o GIALLO | 92.3 | 7.8 | -47.2 | -28.6 | 12/36 | 149.445.6 |
+| solo semaforo VERDE | 76.6 | 6.9 | -24.8 | -18.4 | 7/36 | 109.590.2 |
+| sopra MM200 oppure > 20% sotto il massimo | 83.1 | 8.2 | -45.9 | -18.0 | 9/36 | 170.424.6 |
 
 ## Come leggerlo
 - Un indicatore 'funziona' se la colonna 'vs sempre investito' ha segno sensato, 'positivi %' si sposta davvero rispetto al riferimento e 'decenni coerenti' è pieno. Dove i decenni sono discordi, è rumore.

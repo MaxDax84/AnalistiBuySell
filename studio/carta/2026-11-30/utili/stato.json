@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-03",
+ "ultima_data": "2026-12-04",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -14,58 +14,58 @@
    "data": "2026-12-03",
    "prezzo_eur": 14640.0,
    "var_giorno": 0.0,
-   "percentile": 0.9998252359314925,
+   "percentile": 0.9998250524842547,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.149531600116102,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 14.630086656754749,
-   "var_giorno": 0.0,
-   "percentile": 0.998951415588955,
+   "prezzo_eur": 15.027999409529137,
+   "var_giorno": 0.027198249888060078,
+   "percentile": 0.9993002099370188,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.022786204594272,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 39.629698957155284,
-   "var_giorno": 0.0,
-   "percentile": 0.9993009437259699,
+   "prezzo_eur": 41.13510196040516,
+   "var_giorno": 0.03798673830142918,
+   "percentile": 0.9989503149055283,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 5.944357745750385,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 66.81966614205847,
-   "var_giorno": 0.0,
-   "percentile": 0.9986018874519399,
+   "prezzo_eur": 67.28844733172986,
+   "var_giorno": 0.0070156170591269,
+   "percentile": 0.9986004198740378,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": "2027-02-10"
+   "risultati": ""
   },
   "PAGP": {
    "nome": "Plains GP Holdings, L.P. Class A Units representing Limited ",
    "q": 16.580905937248083,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 23.955265261333658,
-   "var_giorno": 0.0,
-   "percentile": 0.9961551904928346,
+   "prezzo_eur": 23.878334779560667,
+   "var_giorno": -0.0032114226636080767,
+   "percentile": 0.9975507347795661,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": "2027-02-05"
+   "risultati": ""
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.229512804890271,
   "valore": 1994.0
  },
- "valore": 1986.0,
+ "valore": 2013.402503322765,
  "nota": "",
- "valore_prec": 2000.0
+ "valore_prec": 1986.0
 }

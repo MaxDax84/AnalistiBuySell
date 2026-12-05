@@ -81,8 +81,8 @@ TTE,TotalEnergies SE Ordinary Shares,87.44,190781996142.0,USA,USA
 WMB,"Williams Companies, Inc. (The) Common Stock",73.83,187509965983.0,USA,USA
 NVO,Novo Nordisk A/S Common Stock,41.59,184157630327.0,USA,USA
 WELL,Welltower Inc. Common Stock,250.51,183776606780.0,USA,USA
-TD,Toronto Dominion Bank (The) Common Stock,112.435,183621053178.0,USA,USA
 NEE,"NextEra Energy, Inc. Common Stock",87.47,183451360106.0,USA,USA
+TD,Toronto Dominion Bank (The) Common Stock,112.435,182555132612.0,USA,USA
 SHOP,Shopify Inc. Class A Subordinate Voting Shares,140.93,181309547292.0,USA,USA
 QCOM,QUALCOMM Incorporated Common Stock,169.01,180840700000.0,USA,USA
 DE,Deere & Company Common Stock,665.78,179511206801.0,USA,USA
@@ -101,7 +101,7 @@ BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),78.45,154713838086.0,USA,USA
 T,AT&T Inc.,22.875,154096829780.0,USA,USA
 TJX,"TJX Companies, Inc. (The) Common Stock",137.59,150543154770.0,USA,USA
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),23.585,150517248812.0,USA,USA
-CRM,"Salesforce, Inc. Common Stock",182.81,150452630000.0,USA,USA
+CRM,"Salesforce, Inc. Common Stock",182.81,145516760000.0,USA,USA
 ISRG,"Intuitive Surgical, Inc. Common Stock",419.02,145250650716.0,USA,USA
 HDB,HDFC Bank Limited Common Stock,27.97,143517504045.0,USA,USA
 CB,Chubb Limited  Common Stock,373.9,142859421106.0,USA,USA
@@ -139,9 +139,9 @@ PDD,PDD Holdings Inc. American Depositary Shares,85.32,121444186138.0,USA,USA
 PH,Parker-Hannifin Corporation Common Stock,960.672,121137660246.0,USA,USA
 FTNT,"Fortinet, Inc. Common Stock",164.46,120830364005.0,USA,USA
 SYK,Stryker Corporation Common Stock,313.54,119361857394.0,USA,USA
-MDT,Medtronic plc. Ordinary Shares,92.95,118895866876.0,USA,USA
 BP,BP p.l.c. Common Stock,44.09,115424551380.0,USA,USA
 NEM,Newmont Corporation,110.8634,115208489746.0,USA,USA
+MDT,Medtronic plc. Ordinary Shares,92.95,113993447783.0,USA,USA
 CME,CME Group Inc. Class A Common Stock,317.11,113503617058.0,USA,USA
 SO,Southern Company (The) Common Stock,96.12,111908770107.0,USA,USA
 BMO,Bank Of Montreal Common Stock,161.515,111471201929.0,USA,USA
@@ -167,11 +167,10 @@ BNY,The Bank of New York Mellon Corporation Common Stock,147.98,99575518550.0,US
 EQNR,Equinor ASA,39.82,99560792415.0,USA,USA
 MRNA,"Moderna, Inc. Common Stock",246.02,99544852270.0,USA,USA
 VLO,Valero Energy Corporation Common Stock,356.87,99525475828.0,USA,USA
-CM,Canadian Imperial Bank of Commerce Common Stock,108.865,98844644963.0,USA,USA
 ICE,Intercontinental Exchange Inc. Common Stock,176.65,98722338480.0,USA,USA
 MMM,3M Company Common Stock,191.035,98713434169.0,USA,USA
+CM,Canadian Imperial Bank of Commerce Common Stock,108.865,98049340415.0,USA,USA
 PSX,Phillips 66 Common Stock,251.26,98009581676.0,USA,USA
-BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,44.03,98007885600.0,USA,USA
 CSX,CSX Corporation Common Stock,52.68,97110217703.0,USA,USA
 HCA,"HCA Healthcare, Inc. Common Stock",461.965,96501023763.0,USA,USA
 CNQ,Canadian Natural Resources Limited Common Stock,47.06,96262359440.0,USA,USA
@@ -315,7 +314,7 @@ MDLN,Medline Inc. Class A Common Stock,38.37,50468883423.0,USA,USA
 LHX,"L3Harris Technologies, Inc. Common Stock",269.825,50241612782.0,USA,USA
 ONC,BeOne Medicines Ltd. American Depositary Shares,438.97,50141821899.0,USA,USA
 KDP,Keurig Dr Pepper Inc. Common Stock,34.985,49945111370.0,USA,USA
-ZS,"Zscaler, Inc. Common Stock",303.01,49732237717.0,USA,USA
+ZS,"Zscaler, Inc. Common Stock",303.01,49732640417.0,USA,USA
 HBANL,"Huntington Bancshares Incorporated Depositary Shares, Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock",24.67,49719603482.0,USA,USA
 DVN,Devon Energy Corporation Common Stock,43.42,49486395340.0,USA,USA
 ADSK,"Autodesk, Inc. Common Stock",237.19,49335520000.0,USA,USA
@@ -371,8 +370,8 @@ PAYX,"Paychex, Inc. Common Stock",115.3,41044548537.0,USA,USA
 AU,AngloGold Ashanti PLC Ordinary Shares,81.01,40972367429.0,USA,USA
 PRU,"Prudential Financial, Inc. Common Stock",119.39,40950770000.0,USA,USA
 RBLX,Roblox Corporation Class A Common Stock,57.14,40895860705.0,USA,USA
+OKTA,"Okta, Inc. Class A Common Stock",232.09,40607565114.0,USA,USA
 WDAY,"Workday, Inc. Class A Common Stock",170.53,40586140000.0,USA,USA
-OKTA,"Okta, Inc. Class A Common Stock",232.09,40574189180.0,USA,USA
 SYY,Sysco Corporation Common Stock,82.15,40440042605.0,USA,USA
 RVMD,"Revolution Medicines, Inc. Common Stock",186.455,40328785085.0,USA,USA
 KB,KB Financial Group Inc,113.21,40154198366.0,USA,USA
@@ -404,6 +403,7 @@ GMAB,Genmab A/S ADS,59.91,37387347731.0,USA,USA
 VMC,Vulcan Materials Company (Holding Company) Common Stock,290.12,37235283711.0,USA,USA
 HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,18.45,37183894781.0,USA,USA
 HBANZ,"Huntington Bancshares Incorporated Depositary Shares, Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock",18.215,36710278777.0,USA,USA
+BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,46.055,36472178135.0,USA,USA
 UMC,United Microelectronics Corporation (NEW) Common Stock,14.475,36442712619.0,USA,USA
 MCHP,Microchip Technology Incorporated Common Stock,66.84,36375907229.0,USA,USA
 SN,"SharkNinja, Inc. Ordinary Shares",257.815,36329098630.0,USA,USA
@@ -474,7 +474,6 @@ CQP,"Cheniere Energy Partners, LP Common Units",61.26,29653374947.0,USA,USA
 CPAY,"Corpay, Inc. Common Stock",463.5,29650941815.0,USA,USA
 CCJ,Cameco Corporation Common Stock,68.07,29646729812.0,USA,USA
 FLEX,Flex Ltd. Ordinary Shares,80.18,29623367265.0,USA,USA
-DG,Dollar General Corporation Common Stock,134.0275,29568716822.0,USA,USA
 RYAAY,Ryanair Holdings plc American Depositary Shares,56.06,29500666211.0,USA,USA
 ATO,Atmos Energy Corporation Common Stock,173.2,29480489949.0,USA,USA
 BSP,Bending Spoons S.p.A. Ordinary Shares,42.41,29452867113.0,USA,USA
@@ -483,6 +482,7 @@ AGNCL,"AGNC Investment Corp. Depositary Shares Each Representing a 1/1,000th Int
 AXON,"Axon Enterprise, Inc. Common Stock",360.5,29356492676.0,USA,USA
 FISV,"Fiserv, Inc. Common Stock",55.12,29326470326.0,USA,USA
 VRSN,"VeriSign, Inc. Common Stock",326.565,29292880500.0,USA,USA
+DG,Dollar General Corporation Common Stock,134.0275,29270104758.0,USA,USA
 PHG,Koninklijke Philips N.V. NY Registry Shares,29.72,29211335870.0,USA,USA
 VLTO,Veralto Corp Common Stock ,119.78,29123527679.0,USA,USA
 DGX,Quest Diagnostics Incorporated Common Stock,264.45,29094543855.0,USA,USA
@@ -506,7 +506,6 @@ PPG,"PPG Industries, Inc. Common Stock",124.47,27495423000.0,USA,USA
 AER,AerCap Holdings N.V. Ordinary Shares,177.55,27419058041.0,USA,USA
 ATI,ATI Inc. Common Stock,201.69,27394079758.0,USA,USA
 FE,FirstEnergy Corp. Common Stock,47.205,27332169080.0,USA,USA
-ULTA,"Ulta Beauty, Inc. Common Stock",636.31,27207006372.0,USA,USA
 ECHO,EchoStar  Corporation Common Stock,93.44,27188998803.0,USA,USA
 ES,Eversource Energy (D/B/A) Common Stock,71.88,27100740653.0,USA,USA
 SYM,Symbotic Inc. Class A Common Stock,40.595,27001416026.0,USA,USA
@@ -514,6 +513,7 @@ VICI,VICI Properties Inc. Common Stock,24.44,26910531673.0,USA,USA
 PPL,PPL Corporation Common Stock,35.74,26903207266.0,USA,USA
 EXPD,"Expeditors International of Washington, Inc. Common Stock",208.02,26857601365.0,USA,USA
 CHD,"Church & Dwight Company, Inc. Common Stock",113.46,26780196620.0,USA,USA
+ULTA,"Ulta Beauty, Inc. Common Stock",636.31,26716214742.0,USA,USA
 DXCM,"DexCom, Inc. Common Stock",71.54,26680908960.0,USA,USA
 IHG,Intercontinental Hotels Group American Depositary Shares (Each representing one Ordinary Share),180.85,26614123637.0,USA,USA
 EC,Ecopetrol S.A. American Depositary Shares,12.94,26602501471.0,USA,USA
@@ -536,9 +536,9 @@ CFG,"Citizens Financial Group, Inc. Common Stock",59.99,25147509790.0,USA,USA
 BRO,"Brown & Brown, Inc. Common Stock",75.61,25079219191.0,USA,USA
 TCOM,Trip.com Group Limited American Depositary Shares,39.74,25024485522.0,USA,USA
 ARXS,"Arxis, Inc. Class A Common Stock",57.97,24968947558.0,USA,USA
+RBRK,"Rubrik, Inc. Class A Common Stock",118.84,24858209876.0,USA,USA
 STE,STERIS plc (Ireland) Ordinary Shares,255.95,24854541769.0,USA,USA
 EIX,Edison International Common Stock,64.19,24699491716.0,USA,USA
-RBRK,"Rubrik, Inc. Class A Common Stock",118.84,24636058818.0,USA,USA
 STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,58.26,24606379404.0,USA,USA
 IOT,Samsara Inc. Class A Common Stock,41.8434,24503713002.0,USA,USA
 STZ,"Constellation Brands, Inc. Common Stock",144.64,24472869160.0,USA,USA
@@ -583,9 +583,9 @@ WWD,"Woodward, Inc. Common Stock",372.25,21716295932.0,USA,USA
 NRG,"NRG Energy, Inc. Common Stock",102.85,21600688648.0,USA,USA
 TSN,"Tyson Foods, Inc. Common Stock",62.685,21596873456.0,USA,USA
 NI,NiSource Inc Common Stock,44.81,21493951848.0,USA,USA
+CRDO,Credo Technology Group Holding Ltd Ordinary Shares,113.61,21482738484.0,USA,USA
 LPLA,LPL Financial Holdings Inc. Common Stock,275.475,21450801071.0,USA,USA
 PTC,PTC Inc. Common Stock,196.61,21435540124.0,USA,USA
-CRDO,Credo Technology Group Holding Ltd Ordinary Shares,113.61,21353217404.0,USA,USA
 RS,"Reliance, Inc. Common Stock",418.79,21333962489.0,USA,USA
 IFF,"International Flavors & Fragrances, Inc. Common Stock",84.865,21249457080.0,USA,USA
 DD,"DuPont de Nemours, Inc. Common Stock",160.33,21248909752.0,USA,USA
@@ -726,13 +726,13 @@ ZBRA,Zebra Technologies Corporation Class A Common Stock,328.71,15478117004.0,US
 MTZ,"MasTec, Inc. Common Stock",192.57,15463531411.0,USA,USA
 AEG,Aegon Ltd. New York Registry Shares,8.59,15459240067.0,USA,USA
 EG,"Everest Group, Ltd. Common Stock",417.14,15452115351.0,USA,USA
+NTSK,"Netskope, Inc. Class A Common Stock",37.03,15425908669.0,USA,USA
 TME,"Tencent Music Entertainment Group American Depositary Shares, each representing two Class A Ordinary Shares",9.79,15408525055.0,USA,USA
 CRBG,Corebridge Financial Inc. Common Stock,35.04,15364195921.0,USA,USA
 AIZ,"Assurant, Inc. Common Stock",312.265,15321860228.0,USA,USA
 CNH,CNH Industrial N.V. Common Shares,12.365,15275890178.0,USA,USA
 VNOM,"Viper Energy, Inc. Class A Common Stock",42.31,15252778990.0,USA,USA
 APA,APA Corporation Common Stock,45.205,15177850206.0,USA,USA
-NTSK,"Netskope, Inc. Class A Common Stock",37.03,15130004308.0,USA,USA
 WPC,W. P. Carey Inc. REIT,65.655,15108429592.0,USA,USA
 MKSI,MKS Inc. Common Stock,223.12,15087480382.0,USA,USA
 SGI,Somnigroup International Inc. Common Stock,65.21,15014598001.0,USA,USA
@@ -798,7 +798,6 @@ CR,Crane Company Common Stock,229.94,13298156351.0,USA,USA
 TOL,"Toll Brothers, Inc. Common Stock",143.855,13255806685.0,USA,USA
 BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,34.95,13193585157.0,USA,USA
 RNR,RenaissanceRe Holdings Ltd. Common Stock,326.22,13182298684.0,USA,USA
-DKS,Dick's Sporting Goods Inc Common Stock,147.87,13149569836.0,USA,USA
 WSO,"Watsco, Inc. Common Stock",317.195,13116040846.0,USA,USA
 CSGP,"CoStar Group, Inc. Common Stock",32.54,13092056653.0,USA,USA
 EHC,Encompass Health Corporation Common Stock,133.26,13075952668.0,USA,USA
@@ -838,6 +837,7 @@ PINS,"Pinterest, Inc. Class A Common Stock",21.55,12359093952.0,USA,USA
 ELS,"Equity Lifestyle Properties, Inc. Common Stock",63.38,12345512342.0,USA,USA
 FLUT,Flutter Entertainment plc Ordinary Shares,71.0,12344858395.0,USA,USA
 RYAN,"Ryan Specialty Holdings, Inc. Class A Common Stock",48.97,12319932392.0,USA,USA
+DKS,Dick's Sporting Goods Inc Common Stock,147.87,12313530452.0,USA,USA
 HII,"Huntington Ingalls Industries, Inc. Common Stock",311.09,12258831205.0,USA,USA
 AMH,American Homes 4 Rent Common Shares of Beneficial Interest,33.075,12256152930.0,USA,USA
 AGI,Alamos Gold Inc. Class A Common Shares,29.21,12226172944.0,USA,USA
@@ -851,7 +851,6 @@ JAN,"Janus Living, Inc. Class A-1 Common Stock",34.99,11913334877.0,USA,USA
 GDDY,GoDaddy Inc. Class A Common Stock,98.195,11908569265.0,USA,USA
 INIO,INNIO N.V. Ordinary Shares,15.82,11865000000.0,USA,USA
 EQX,Equinox Gold Corp. Common Shares,9.895,11830373469.0,USA,USA
-FIVE,"Five Below, Inc. Common Stock",214.0,11781563490.0,USA,USA
 RRC,Range Resources Corporation Common Stock,50.385,11774511411.0,USA,USA
 UDR,"UDR, Inc. Common Stock",37.05,11740728929.0,USA,USA
 DPZ,Domino's Pizza Inc Common Stock,356.54,11728759806.0,USA,USA
@@ -872,6 +871,7 @@ FNF,"Fidelity National Financial, Inc. Common Stock",42.75,11465243354.0,USA,USA
 LI,Li Auto Inc. American Depositary Shares,11.725,11458543196.0,USA,USA
 SREA,DBA Sempra 5.750% Junior Subordinated Notes due 2079,18.08,11447277420.0,USA,USA
 FDS,FactSet Research Systems Inc. Common Stock,324.24,11435902649.0,USA,USA
+FIVE,"Five Below, Inc. Common Stock",214.0,11419186804.0,USA,USA
 SKM,"SK Telecom Co., Ltd. Common Stock",29.545,11332871100.0,USA,USA
 RRX,Regal Rexnord Corporation Common Stock,170.1,11328187462.0,USA,USA
 PNR,Pentair plc. Ordinary Share,70.79,11301954939.0,USA,USA
@@ -903,8 +903,8 @@ PRAX,"Praxis Precision Medicines, Inc. Common Stock",387.12,10820605197.0,USA,US
 DECK,Deckers Outdoor Corporation Common Stock,80.98,10809209347.0,USA,USA
 ACM,AECOM Common Stock,83.705,10782045821.0,USA,USA
 OGE,OGE Energy Corp Common Stock,52.11,10772490557.0,USA,USA
-HRL,Hormel Foods Corporation Common Stock,19.51,10737344108.0,USA,USA
-DCI,"Donaldson Company, Inc. Common Stock",92.18,10684595691.0,USA,USA
+HRL,Hormel Foods Corporation Common Stock,19.51,10737915985.0,USA,USA
+DCI,"Donaldson Company, Inc. Common Stock",92.18,10670866125.0,USA,USA
 SATA,"Strive, Inc. Variable Rate Series A Perpetual Preferred Stock",83.5,10662669023.0,USA,USA
 TGTX,"TG Therapeutics, Inc. Common Stock",70.47,10651387369.0,USA,USA
 SATS,"Strive, Inc. 15% Series A Perpetual SATS Preferred Stock",83.37,10646068460.0,USA,USA
@@ -990,8 +990,8 @@ HMY,Harmony Gold Mining Company Limited,14.44,9195377069.0,USA,USA
 PODD,Insulet Corporation Common Stock,132.18,9169464464.0,USA,USA
 KNSL,"Kinsale Capital Group, Inc. Common Stock",407.12,9164248808.0,USA,USA
 MUSA,Murphy USA Inc. Common Stock,502.375,9092943793.0,USA,USA
-GTLB,GitLab Inc. Class A Common Stock,54.23,9034718000.0,USA,USA
 PAYP,PayPay Corporation American Depository Shares,13.34,9033089421.0,USA,USA
+GTLB,GitLab Inc. Class A Common Stock,54.23,9019356376.0,USA,USA
 ATR,"AptarGroup, Inc. Common Stock",142.18,9012645176.0,USA,USA
 RMBS,Rambus Inc. Common Stock,84.06,9002488499.0,USA,USA
 AMKR,"Amkor Technology, Inc. Common Stock",36.24,8980641249.0,USA,USA
@@ -1149,7 +1149,7 @@ AAON,"AAON, Inc. Common Stock",84.46,6964785706.0,USA,USA
 MOS,Mosaic Company (The) Common Stock,21.88,6955731971.0,USA,USA
 IREN,IREN Limited Ordinary Shares,16.295,6914903556.0,USA,USA
 MIRM,"Mirum Pharmaceuticals, Inc. Common Stock",105.91,6914021280.0,USA,USA
-IBP,"Installed Building Products, Inc. Common Stock",246.12,6895057215.0,USA,USA
+IBP,"Installed Building Products, Inc. Common Stock",246.12,6898510278.0,USA,USA
 SM,SM Energy Company Common Stock,29.245,6873139545.0,USA,USA
 TTAN,"ServiceTitan, Inc. Class A Common Stock",71.2,6868514694.0,USA,USA
 PRS,"Prudential Financial, Inc. 5.625% Junior Subordinated Notes due 2058",19.4838,6858297600.0,USA,USA
@@ -1276,7 +1276,6 @@ CMSD,CMS Energy Corporation 5.875% Junior Subordinated Notes due 2079,19.05,5702
 WFRD,Weatherford International Corp Common Stock,78.64,5699063134.0,USA,USA
 SIMO,Silicon Motion Technology Corporation American Depositary Shares,167.72,5687089174.0,USA,USA
 HRB,"H&R Block, Inc. Common Stock",46.69,5675313912.0,USA,USA
-BIP,Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares,46.055,5665735010.0,USA,USA
 ACI,"Albertsons Companies, Inc. Class A Common Stock",12.01,5650493900.0,USA,USA
 VEON,VEON Ltd. ADS,82.04,5649372438.0,USA,USA
 SBRA,"Sabra Health Care REIT, Inc. Common Stock",21.56,5647889099.0,USA,USA
@@ -1297,9 +1296,9 @@ BVN,Buenaventura Mining Company Inc.,21.895,5561042453.0,USA,USA
 CGABL,The Carlyle Group Inc. 4.625% Subordinated Notes due 2061,15.32,5541319175.0,USA,USA
 OLLI,"Ollie's Bargain Outlet Holdings, Inc. Common Stock",93.27,5540462128.0,USA,USA
 CTVA,"Corteva, Inc. Common Stock ",8.295,5535444285.0,USA,USA
+VSXY,Victorias Secret & Co. Common Stock ,69.3,5534842837.0,USA,USA
 RDNT,"RadNet, Inc. Common Stock",70.23,5532360665.0,USA,USA
 HOMB,"Home BancShares, Inc. Common Stock",27.81,5527708351.0,USA,USA
-VSXY,Victorias Secret & Co. Common Stock ,69.3,5527647903.0,USA,USA
 OTEX,Open Text Corporation Common Shares,22.87,5524017650.0,USA,USA
 AVAV,"AeroVironment, Inc. Common Stock",108.6,5519128237.0,USA,USA
 TVTX,"Travere Therapeutics, Inc. Common Stock",57.36,5506110011.0,USA,USA
@@ -1321,7 +1320,6 @@ CMBT,CMB.TECH NV Ordinary Shares,18.55,5382649215.0,USA,USA
 OGS,"ONE Gas, Inc. Common Stock",85.575,5379000697.0,USA,USA
 LIVN,LivaNova PLC Ordinary Shares,97.08,5347827418.0,USA,USA
 WFG,West Fraser Timber Co. Ltd Common stock,68.245,5343844332.0,USA,USA
-M,Macy's Inc Common Stock,20.45,5341062411.0,USA,USA
 OBDC,Blue Owl Capital Corporation Common Stock,10.895,5338872950.0,USA,USA
 IFS,Intercorp Financial Services Inc. Common Shares,48.32,5334417106.0,USA,USA
 MRCY,Mercury Systems Inc Common Stock,87.55,5333738610.0,USA,USA
@@ -1332,6 +1330,7 @@ EWTX,"Edgewise Therapeutics, Inc. Common Stock",48.63,5324146765.0,USA,USA
 INSW,"International Seaways, Inc. Common Stock ",103.86,5312994339.0,USA,USA
 SEZL,Sezzle Inc. Common Stock,156.94,5301967110.0,USA,USA
 HGTY,"Hagerty, Inc. Class A Common Stock",15.42,5299889420.0,USA,USA
+M,Macy's Inc Common Stock,20.45,5299488624.0,USA,USA
 BRZE,"Braze, Inc. Class A Common Stock",46.63,5296441831.0,USA,USA
 OZK,Bank OZK Common Stock,46.75,5289114171.0,USA,USA
 CVCO,"Cavco Industries, Inc. Common Stock When Issued",692.27,5282304623.0,USA,USA
@@ -1472,14 +1471,12 @@ COLD,"Americold Realty Trust, Inc. Common Stock",15.71,4485708458.0,USA,USA
 TEO,Telecom Argentina SA,10.4,4479671061.0,USA,USA
 FELE,"Franklin Electric Co., Inc. Common Stock",101.08,4464749288.0,USA,USA
 MUR,Murphy Oil Corporation Common Stock,31.135,4464171327.0,USA,USA
-TXR,Torex Resources Inc. Common Shares,48.17,4455790800.0,USA,USA
 CDNA,"CareDx, Inc. Common Stock",84.77,4454051969.0,USA,USA
 CNK,"Cinemark Holdings Inc Cinemark Holdings, Inc. Common Stock",38.31,4446797698.0,USA,USA
 BDC,Belden Inc Common Stock,113.645,4443522114.0,USA,USA
 KRMN,Karman Holdings Inc. Common Stock,33.49,4438553881.0,USA,USA
 OKLO,Oklo Inc. Class A common stock,22.725,4437956001.0,USA,USA
 PL,Planet Labs PBC Class A Common Stock,12.195,4437126226.0,USA,USA
-AGX,"Argan, Inc. Common Stock",316.07,4434412161.0,USA,USA
 RLAY,"Relay Therapeutics, Inc. Common Stock",20.045,4429132576.0,USA,USA
 HCXY,"Hercules Capital, Inc. 6.25% Notes due 2033",24.3301,4420187535.0,USA,USA
 PLMR,"Palomar Holdings, Inc. Common stock",168.09,4419917977.0,USA,USA
@@ -1488,13 +1485,14 @@ EXPO,"Exponent, Inc. Common Stock",92.64,4405259246.0,USA,USA
 VKTX,"Viking Therapeutics, Inc. Common Stock",34.47,4395689855.0,USA,USA
 SKT,Tanger Inc. Common Stock,38.26,4395131541.0,USA,USA
 VRDN,"Viridian Therapeutics, Inc. Common Stock",38.62,4385627300.0,USA,USA
-OXLCZ,Oxford Lane Capital Corp. 5.00% Notes due 2027,25.21,4376456000.0,USA,USA
+AGX,"Argan, Inc. Common Stock",316.07,4371476303.0,USA,USA
 SLGN,Silgan Holdings Inc. Common Stock,41.35,4369951527.0,USA,USA
 PIPR,Piper Sandler Companies Common Stock,62.16,4368853316.0,USA,USA
 GEF.B,"Greif, Inc. Corporation Class B Common Stock",97.24,4368825364.0,USA,USA
 ARX,Accelerant Holdings Class A Common Shares,20.0,4347354220.0,USA,USA
 PAY,"Paymentus Holdings, Inc. Class A Common Stock",34.47,4347051272.0,USA,USA
 MCY,Mercury General Corporation Common Stock,78.35,4339698925.0,USA,USA
+TXR,Torex Resources Inc. Common Shares,48.17,4323543293.0,USA,USA
 OXLCM,"Oxford Lane Capital Corp. Preferred Stock Shares, 8.25% Series 2031",24.85,4313960000.0,USA,USA
 EE,"Excelerate Energy, Inc. Class A Common Stock",38.02,4289446588.0,USA,USA
 MBLY,Mobileye Global Inc. Class A Common Stock,5.035,4280615310.0,USA,USA
@@ -1534,11 +1532,11 @@ CORZ,"Core Scientific, Inc. Common Stock",12.65,4076287930.0,USA,USA
 QTWO,"Q2 Holdings, Inc. Common Stock",65.895,4071094710.0,USA,USA
 SFBS,"ServisFirst Bancshares, Inc. Common Stock",37.2,4067427503.0,USA,USA
 ASO,"Academy Sports and Outdoors, Inc. Common Stock",66.015,4065130489.0,USA,USA
+DOO,BRP Inc. Common Subordinate Voting Shares,56.86,4057059993.0,USA,USA
 MTH,Meritage Homes Corporation Common Stock,62.89,4051576620.0,USA,USA
 FFIN,"First Financial Bankshares, Inc. Common Stock",28.275,4047874136.0,USA,USA
 MDU,"MDU Resources Group, Inc. Common Stock (Holding Company)",18.965,4047280008.0,USA,USA
 DIOD,Diodes Incorporated Common Stock,88.56,4047218834.0,USA,USA
-DOO,BRP Inc. Common Subordinate Voting Shares,56.86,4045606172.0,USA,USA
 GTX,Garrett Motion Inc. Common Stock,21.895,4041940794.0,USA,USA
 MGNI,"Magnite, Inc. Common Stock",28.15,4041199024.0,USA,USA
 STWD,"STARWOOD PROPERTY TRUST, INC. Starwood Property Trust Inc.",11.095,4038635231.0,USA,USA
@@ -1568,7 +1566,6 @@ REGCP,Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred
 SRAD,Sportradar Group AG Class A Ordinary Shares,12.535,3907878558.0,USA,USA
 SKE,Skeena Resources Limited Common Shares,31.035,3899363092.0,USA,USA
 TDW,Tidewater Inc. Common Stock,78.49,3898164721.0,USA,USA
-SIG,Signet Jewelers Limited Common Shares,101.54,3890732854.0,USA,USA
 MSGE,Madison Square Garden Entertainment Corp. Class A Common Stock,82.03,3890366428.0,USA,USA
 CATY,Cathay General Bancorp Common Stock,59.02,3889433522.0,USA,USA
 CGAU,Centerra Gold Inc. Common Shares,20.03,3879246334.0,USA,USA
@@ -1591,6 +1588,7 @@ CRK,"Comstock Resources, Inc. Common Stock",12.9,3787616098.0,USA,USA
 CNR,"Core Natural Resources, Inc. Common Stock",77.645,3781028484.0,USA,USA
 CELC,Celcuity Inc. Common Stock,76.94,3779778599.0,USA,USA
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,13.15,3776211071.0,USA,USA
+SIG,Signet Jewelers Limited Common Shares,101.54,3769151600.0,USA,USA
 KD,"Kyndryl Holdings, Inc. Common Stock",17.3,3768427479.0,USA,USA
 THO,"Thor Industries, Inc. Common Stock",72.75,3766864050.0,USA,USA
 AXGN,"Axogen, Inc. Common Stock",63.06,3766618888.0,USA,USA
@@ -1619,9 +1617,9 @@ UNF,Unifirst Corporation Common Stock,200.885,3633529937.0,USA,USA
 LILAP,Liberty Latin America Ltd. 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares,19.45,3623535000.0,USA,USA
 HP,"Helmerich & Payne, Inc. Common Stock",36.14,3612817571.0,USA,USA
 DLO,DLocal Limited Class A Common Shares,12.23,3607017822.0,USA,USA
-NP,Neptune Insurance Holdings Inc. Class A Common Stock,26.095,3605593069.0,USA,USA
 HIMS,"Hims & Hers Health, Inc. Class A Common Stock",15.38,3605263050.0,USA,USA
 SLS,"SELLAS Life Sciences Group, Inc. Common Stock",17.68,3604229790.0,USA,USA
+NP,Neptune Insurance Holdings Inc. Class A Common Stock,26.095,3601523997.0,USA,USA
 TRMD,TORM plc Class A Common Stock,35.08,3600989257.0,USA,USA
 INDB,Independent Bank Corp. Common Stock,77.61,3596651825.0,USA,USA
 LEGN,Legend Biotech Corporation American Depositary Shares,18.48,3594145872.0,USA,USA
@@ -1753,7 +1751,6 @@ DTG,DTE Energy Company 2021 Series E 4.375% Junior Subordinated Debentures,14.85
 FULTP,"Fulton Financial Corporation Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series A",16.34,3092741817.0,USA,USA
 DAVE,Dave Inc. Class A Common Stock,241.73,3092467844.0,USA,USA
 IPGP,IPG Photonics Corporation Common Stock,72.58,3085240801.0,USA,USA
-KSS,Kohl's Corporation Common Stock,27.13,3075902953.0,USA,USA
 XNCR,"Xencor, Inc. Common Stock",40.97,3074376058.0,USA,USA
 PHI,PLDT Inc. Sponsored ADR,14.18,3063670890.0,USA,USA
 WDFC,WD-40 Company Common Stock,228.485,3059981478.0,USA,USA
@@ -1773,6 +1770,7 @@ MGEE,"MGE Energy, Inc",79.79,3017938262.0,USA,USA
 ARIS,Aris Mining Corporation Common Shares,14.59,3015753000.0,USA,USA
 MNDY,monday.com Ltd. Ordinary Shares,70.26,3014641885.0,USA,USA
 LCLN,"Lincoln International, Inc. Class A Common Stock",29.02,3013309925.0,USA,USA
+KSS,Kohl's Corporation Common Stock,27.13,3010481752.0,USA,USA
 HTGC,"Hercules Capital, Inc. Common Stock",15.87,3008139393.0,USA,USA
 CSQ,Calamos Strategic Total Return Common Stock,18.93,3007742684.0,USA,USA
 DRH,Diamondrock Hospitality Company Common Stock,14.66,3000267046.0,USA,USA
@@ -1861,6 +1859,7 @@ NMFCZ,New Mountain Finance Corporation 8.250% Notes due 2028,25.12,2671787340.0,
 ZLAB,Zai Lab Limited American Depositary Shares,23.61,2654822554.0,USA,USA
 LIND,Lindblad Expeditions Holdings Inc. Common Stock,40.39,2651922217.0,USA,USA
 AD,"Array Digital Infrastructure, Inc. Common Shares",30.655,2651657500.0,USA,USA
+ATEN,"A10 Networks, Inc. Common Stock",34.375,2650504450.0,USA,USA
 RGC,Regencell Bioscience Holdings Limited Ordinary Shares,5.33,2643063724.0,USA,USA
 ALGT,Allegiant Travel Company Common Stock,96.48,2634623258.0,USA,USA
 GRND,Grindr Inc. Common Stock,14.87,2627968230.0,USA,USA
@@ -1904,10 +1903,10 @@ OUST,"Ouster, Inc. Common Stock",34.1,2489203463.0,USA,USA
 TGLS,Tecnoglass Holdings Inc. Common Stock,56.05,2486631122.0,USA,USA
 BANR,Banner Corporation Common Stock,68.1,2481704422.0,USA,USA
 CHA,Chagee Holdings Limited American Depositary Shares,12.99,2478015605.0,USA,USA
-ATEN,"A10 Networks, Inc. Common Stock",34.375,2476771516.0,USA,USA
 TALO,"Talos Energy, Inc. Common Stock",14.925,2474441824.0,USA,USA
 PENN,"PENN Entertainment, Inc. Common Stock",18.43,2474297423.0,USA,USA
 VCYT,"Veracyte, Inc. Common Stock",30.66,2474123417.0,USA,USA
+LYCA,"Lycia Therapeutics, Inc. Common Stock",42.87,2473758948.0,USA,USA
 AMPL,"Amplitude, Inc. Class A Common Stock",19.4,2473460346.0,USA,USA
 BRVE,"Braveheart Bio, Inc. Common Stock",27.52,2473232087.0,USA,USA
 MFAO,"MFA Financial, Inc. 9.000% Senior Notes due 2029",24.08,2472262344.0,USA,USA
@@ -1976,7 +1975,6 @@ BCC,"Boise Cascade, L.L.C. Common Stock",65.01,2262528793.0,USA,USA
 SMA,"SmartStop Self Storage REIT, Inc. Common Stock",40.82,2260114412.0,USA,USA
 MARA,"MARA Holdings, Inc. Common Stock",5.815,2252768233.0,USA,USA
 PRGO,Perrigo Company plc Ordinary Shares,16.12,2237486177.0,USA,USA
-LYCA,"Lycia Therapeutics, Inc. Common Stock",42.87,2233293744.0,USA,USA
 TRVI,"Trevi Therapeutics, Inc. Common Stock",15.659,2232337645.0,USA,USA
 ADAMI,"Adamas Trust, Inc. 9.125% Senior Notes Due 2029",24.625,2230518932.0,USA,USA
 BKD,Brookdale Senior Living Inc. Common Stock,9.31,2228032463.0,USA,USA
@@ -2216,11 +2214,11 @@ AFGD,"American Financial Group, Inc. 5.625% Subordinated Debentures due 2060",19
 AFGB,"American Financial Group, Inc. 5.875% Subordinated Debentures due 2059",19.66,1627014278.0,USA,USA
 OCFC,OceanFirst Financial Corp. Common Stock,16.82,1626829895.0,USA,USA
 SG,"Sweetgreen, Inc. Class A Common Stock",13.6447,1626605591.0,USA,USA
+CBRL,"Cracker Barrel Old Country Store, Inc Common Stock",72.24,1620390445.0,USA,USA
 CDZIP,"Cadiz, Inc. Depositary Shares",17.9701,1617898671.0,USA,USA
 NTLA,"Intellia Therapeutics, Inc. Common Stock",11.525,1617631851.0,USA,USA
 PDFS,"PDF Solutions, Inc. Common Stock",38.28,1617384664.0,USA,USA
 BY,"Byline Bancorp, Inc. Common Stock",36.32,1616835357.0,USA,USA
-CBRL,"Cracker Barrel Old Country Store, Inc Common Stock",72.24,1614739543.0,USA,USA
 NBTX,Nanobiotix S.A. American Depositary Shares,31.77,1614167078.0,USA,USA
 AAPG,Ascentage Pharma Group International American Depository Shares,17.295,1614151828.0,USA,USA
 MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock",10.84,1612585186.0,USA,USA
@@ -2298,10 +2296,10 @@ CLSK,"CleanSpark, Inc. Common Stock",5.61,1461459669.0,USA,USA
 EFC,Ellington Financial Inc. Common Stock ,11.19,1452402022.0,USA,USA
 GSL,Global Ship Lease Inc New Class A Common Shares,40.4,1451097058.0,USA,USA
 ALHC,"Alignment Healthcare, Inc. Common Stock",6.925,1449183628.0,USA,USA
+CXM,"Sprinklr, Inc. Class A Common Stock",6.22,1448137943.0,USA,USA
 LMRI,"Lumexa Imaging Holdings, Inc. Common Stock",15.05,1446650954.0,USA,USA
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",9.717,1445524931.0,USA,USA
 LOB,"Live Oak Bancshares, Inc. Common Stock",31.15,1444670775.0,USA,USA
-CXM,"Sprinklr, Inc. Class A Common Stock",6.22,1444105735.0,USA,USA
 HIMX,"Himax Technologies, Inc. American Depositary Shares",8.26,1440758050.0,USA,USA
 USPH,"U.S. Physical Therapy, Inc. Common Stock",96.37,1438655787.0,USA,USA
 EYE,"National Vision Holdings, Inc. Common Stock",18.42,1437996332.0,USA,USA
@@ -2419,11 +2417,11 @@ WB,Weibo Corporation American Depositary Share,5.035,1236961400.0,USA,USA
 FLNG,FLEX LNG Ltd. Ordinary Shares,22.83,1234928944.0,USA,USA
 WBTN,WEBTOON Entertainment Inc. Common stock,9.09,1234274569.0,USA,USA
 RES,"RPC, Inc. Common Stock",5.57,1234164690.0,USA,USA
-NVGS,Navigator Gas plc Ordinary Shares,19.967,1231963321.0,USA,USA
 RHLD,Resolute Holdings Management Common Stock ,156.865,1226620770.0,USA,USA
 UMH,"UMH Properties, Inc. Common Stock",14.28,1224222858.0,USA,USA
 OPRA,Opera Limited American Depositary Shares,13.55,1217880951.0,USA,USA
 SENEA,Seneca Foods Corp. Class A Common Stock,35.96,1217195117.0,USA,USA
+NVGS,Navigator Gas plc Ordinary Shares,19.967,1214659519.0,USA,USA
 PDS,Precision Drilling Corporation Common Stock,96.835,1214188501.0,USA,USA
 ALX,"Alexander's, Inc. Common Stock",237.715,1214079442.0,USA,USA
 FUN,Six Flags Entertainment Corporation Common Stock New,11.81,1208278986.0,USA,USA
@@ -2456,7 +2454,6 @@ TK,Teekay Corporation Ltd. Common Stock,13.375,1160662866.0,USA,USA
 SPH,"Suburban Propane Partners, L.P. Common Stock",17.11,1160170686.0,USA,USA
 NHP,"National Healthcare Properties, Inc. Common Stock",15.9,1160099998.0,USA,USA
 AI,"C3.ai, Inc. Class A Common Stock",7.1821,1154737004.0,USA,USA
-PD,"PagerDuty, Inc. Common Stock",14.68,1154580136.0,USA,USA
 NUTX,Nutex Health Inc. Common Stock,168.11,1153368079.0,USA,USA
 GBX,"Greenbrier Companies, Inc. (The) Common Stock",37.17,1152217925.0,USA,USA
 NSSC,"NAPCO Security Technologies, Inc. Common Stock",32.19,1151385987.0,USA,USA
@@ -2464,6 +2461,7 @@ MBINM,"Merchants Bancorp Depositary Shares, Each Representing a 1/40th Interest 
 IMPPP,Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares,25.4,1148426913.0,USA,USA
 STRA,"Strategic Education, Inc. Common Stock",52.45,1147717561.0,USA,USA
 SCCG,Sachem Capital Corp. 8.00% Notes due 2027,24.21,1146156792.0,USA,USA
+PD,"PagerDuty, Inc. Common Stock",14.68,1145837007.0,USA,USA
 SCCE,Sachem Capital Corp. 6.00% Notes due 2027,24.2,1145683370.0,USA,USA
 WLDN,"Willdan Group, Inc. Common Stock",74.65,1144095306.0,USA,USA
 CBLL,"CeriBell, Inc. Common Stock",29.45,1143691045.0,USA,USA
@@ -2627,6 +2625,7 @@ TASK,"TaskUs, Inc. Class A Common Stock",9.9,908143563.0,USA,USA
 RWAYL,Runway Growth Finance Corp. 7.50% Notes due 2027,25.061,907625015.0,USA,USA
 WINA,Winmark Corporation Common Stock,254.96,907452357.0,USA,USA
 GLUE,"Monte Rosa Therapeutics, Inc. Common Stock",10.615,907053013.0,USA,USA
+INN,"Summit Hotel Properties, Inc. Common Stock",6.69,906890787.0,USA,USA
 MTRI,"Mentari Therapeutics, Inc. Common Stock",17.15,905758625.0,USA,USA
 ASA,ASA  Gold and Precious Metals Limited,46.935,905371644.0,USA,USA
 CBIO,"Crescent Biopharma, Inc. Common Stock",23.26,904707981.0,USA,USA
@@ -2640,9 +2639,9 @@ IMC,IMC Rare Earths Ltd Ordinary Shares,8.555,899130500.0,USA,USA
 PSIX,"Power Solutions International, Inc. Common Stock",38.76,894016842.0,USA,USA
 EVC,Entravision Communications Corporation Common Stock,9.67,892427909.0,USA,USA
 FCEL,"FuelCell Energy, Inc. Common Stock",11.11,888291118.0,USA,USA
+SWBI,"Smith & Wesson Brands, Inc. Common Stock",16.45,888116254.0,USA,USA
 MTW,"Manitowoc Company, Inc. (The) Common Stock",24.565,886967865.0,USA,USA
 DEC,Diversified Energy Company Common Stock,12.525,885755475.0,USA,USA
-SWBI,"Smith & Wesson Brands, Inc. Common Stock",16.45,885563510.0,USA,USA
 SBR,Sabine Royalty Trust Common Stock,60.68,884674655.0,USA,USA
 PLOW,"Douglas Dynamics, Inc. Common Stock",38.32,884312403.0,USA,USA
 APPS,"Digital Turbine, Inc. Common Stock",7.25,883740664.0,USA,USA
@@ -2696,6 +2695,7 @@ MAX,"MediaAlpha, Inc. Class A Common Stock",13.93,824545563.0,USA,USA
 AGBK,AGI Inc Class A Common Shares,5.13,821492919.0,USA,USA
 MBINN,Merchants Bancorp Depositary Shares Preferred Series C,17.88,821413833.0,USA,USA
 OLMA,"Olema Oncology, Inc. Common Stock",9.36,819994622.0,USA,USA
+HELP,Helus Pharma Inc. Common Stock,8.37,818388610.0,USA,USA
 CCBG,Capital City Bank Group Common Stock,47.81,818300231.0,USA,USA
 AIFU,AIFU Inc. Class A Ordinary Share,11.29,817161066.0,USA,USA
 KELYB,"Kelly Services, Inc. Class B Common Stock",23.44,816677400.0,USA,USA
@@ -2779,7 +2779,6 @@ FOXF,Fox Factory Holding Corp. Common Stock,17.36,729673732.0,USA,USA
 SRZN,"Surrozen, Inc. Common Stock",34.66,726341961.0,USA,USA
 GRNT,"Granite Ridge Resources, Inc. Common Stock",5.5,725720837.0,USA,USA
 RSVR,"Reservoir Media, Inc. Common Stock",10.96,723484144.0,USA,USA
-INN,"Summit Hotel Properties, Inc. Common Stock",6.69,722246787.0,USA,USA
 BKSY,BlackSky Technology Inc. Class A Common Stock,17.395,720130526.0,USA,USA
 DCTH,"Delcath Systems, Inc. Common Stock",20.68,719417246.0,USA,USA
 UMAC,"Unusual Machines, Inc. Common Stock",13.85,718977073.0,USA,USA
@@ -2827,7 +2826,6 @@ BHFAP,"Brighthouse Financial, Inc. Depositary Shares 6.6% Non-Cumulative Preferr
 BCSF,"Bain Capital Specialty Finance, Inc. Common Stock",10.425,676254185.0,USA,USA
 BCAL,California BanCorp Common Stock,21.155,673697264.0,USA,USA
 NSLRL,Neostellar Capital Corp. 6.00% Notes due 2026,25.25,668448856.0,USA,USA
-HELP,Helus Pharma Inc. Common Stock,8.37,667990173.0,USA,USA
 AROW,Arrow Financial Corporation Common Stock,35.93,665966215.0,USA,USA
 PFIS,Peoples Financial Services Corp. Common Stock,66.42,665011387.0,USA,USA
 CARS,Cars.com Inc. Common Stock ,12.75,663968324.0,USA,USA
@@ -2857,8 +2855,8 @@ MG,Mistras Group Inc Common Stock,20.27,645945590.0,USA,USA
 CBNK,"Capital Bancorp, Inc. Common Stock",39.36,643425516.0,USA,USA
 NIE,Virtus Equity & Convertible Income Fund Common Shares of Beneficial Interest,23.18,642293809.0,USA,USA
 NEWTP,"NewtekOne, Inc. Depositary Shares, Non-Cumulative Perpetual Preferred Stock, Series B",22.23,641980192.0,USA,USA
+PHR,"Phreesia, Inc. Common Stock",10.27,641585920.0,USA,USA
 HQ,Horizon Quantum Holdings Ltd. Class A Ordinary Shares,11.88,641188310.0,USA,USA
-PHR,"Phreesia, Inc. Common Stock",10.27,637468595.0,USA,USA
 FDMT,"4D Molecular Therapeutics, Inc. Common Stock",11.3,637087243.0,USA,USA
 NMFC,New Mountain Finance Corporation Common Stock,6.735,636136847.0,USA,USA
 DMAC,DiaMedica Therapeutics Inc. Common Stock,9.82,635397935.0,USA,USA
@@ -2930,6 +2928,7 @@ NRC,NRC Health Common Stock,27.09,574891464.0,USA,USA
 LYTS,LSI Industries Inc. Common Stock,15.34,572517072.0,USA,USA
 XFLT,XAI Floating Rate & Alternative Income Trust Common Shares of Beneficial Interest,16.08,570333995.0,USA,USA
 CCB,Coastal Financial Corporation Common Stock,37.29,570215933.0,USA,USA
+ELRY,"Elroy Air, Inc. Common Stock",5.78,569790920.0,USA,USA
 CIX,CompX International Inc. Common Stock,46.06,568226421.0,USA,USA
 FOSL,"Fossil Group, Inc. Common Stock",9.49,567568155.0,USA,USA
 VMO,Invesco Municipal Opportunity Trust Common Stock,8.4,566501754.0,USA,USA
@@ -2964,7 +2963,7 @@ NAVI,"Navient Holdings, Inc. Common Stock",5.67,531754305.0,USA,USA
 IRLA,IRulya Therapeutics Inc. Common Stock,48.95,530689957.0,USA,USA
 UHT,Universal Health Realty Income Trust Common Stock,38.045,528813668.0,USA,USA
 SHEN,Shenandoah Telecommunications Co Common Stock,9.55,528741967.0,USA,USA
-TITN,Titan Machinery Inc. Common Stock,22.43,527842880.0,USA,USA
+TITN,Titan Machinery Inc. Common Stock,22.43,527863919.0,USA,USA
 RGNX,REGENXBIO Inc. Common Stock,7.98,527658348.0,USA,USA
 MSIF,"MSC Income Fund, Inc. Common Stock",11.685,527139843.0,USA,USA
 DNA,"Ginkgo Bioworks Holdings, Inc. Class A Common Stock",8.125,526703231.0,USA,USA
@@ -3019,7 +3018,7 @@ AAC,Ares Acquisition Corporation III Class A Ordinary Shares,9.9795,493174416.0,
 TRXB,"TRex Bio, Inc. Common stock",17.1,492285983.0,USA,USA
 FVR,"FrontView REIT, Inc. Common Stock",18.195,492151952.0,USA,USA
 CSV,"Carriage Services, Inc. Common Stock",30.98,491870978.0,USA,USA
-VLGEA,"Village Super Market, Inc. Class A Common Stock",33.17,491125900.0,USA,USA
+VLGEA,"Village Super Market, Inc. Class A Common Stock",33.17,491107258.0,USA,USA
 IPX,IperionX Limited American Depositary Share,14.46,490749365.0,USA,USA
 IIM,Invesco Value Municipal Income Trust Common Stock,10.42,490453134.0,USA,USA
 FBIOP,"Fortress Biotech, Inc. 9.375% Series A Cumulative Redeemable Perpetual Preferred Stock",14.45,487576192.0,USA,USA
@@ -3141,12 +3140,12 @@ SAJ,Saratoga Investment Corp 8.00% Notes due 2027,25.19,394680220.0,USA,USA
 ADV,Advantage Solutions Inc. Class A Common Stock,30.87,394182271.0,USA,USA
 NGS,"Natural Gas Services Group, Inc. Common Stock",30.51,393748269.0,USA,USA
 SAY,Saratoga Investment Corp 8.125% Notes due 2027,25.02,392016638.0,USA,USA
+TCI,"Transcontinental Realty Investors, Inc. Common Stock",44.64,391669798.0,USA,USA
 CLB,Core Laboratories Inc. Common Stock,8.54,391330154.0,USA,USA
 SOR,"Source Capital, Inc. Cmn Shs of BI",46.62,389019797.0,USA,USA
 FNLC,"First Bancorp, Inc  (ME) Common Stock",34.43,388715939.0,USA,USA
 FPI,Farmland Partners Inc. Common Stock,9.2,386199550.0,USA,USA
 PCB,PCB Bancorp Common Stock,27.47,386145268.0,USA,USA
-TCI,"Transcontinental Realty Investors, Inc. Common Stock",44.64,385659066.0,USA,USA
 BWAY,BrainsWay Ltd. American Depositary Shares,9.585,384640385.0,USA,USA
 TACO,Berto Acquisition Corp. Ordinary Shares,10.55,384465548.0,USA,USA
 CZFS,"Citizens Financial Services, Inc. Common Stock",79.91,384421838.0,USA,USA

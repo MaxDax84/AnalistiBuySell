@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-03",
+ "ultima_data": "2026-12-04",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,12 +12,12 @@
    "q": 6.1402002122683905,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 67.59599079612829,
-   "var_giorno": 0.04494692103443887,
-   "percentile": 0.9843342036553525,
+   "prezzo_eur": 68.45369020586773,
+   "var_giorno": 0.012688613623939471,
+   "percentile": 0.9850355405910961,
    "assente": 0,
    "isin": "US76680R2067",
-   "risultati": "2027-02-18"
+   "risultati": ""
   },
   "SPM.MI": {
    "nome": "Saipem",
@@ -25,11 +25,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-01",
    "prezzo_eur": 5.067999839782715,
-   "var_giorno": 0.001977016977306789,
-   "percentile": 0.9936590824319284,
+   "var_giorno": 0.0,
+   "percentile": 0.9938271604938271,
    "assente": 0,
    "isin": "IT0005495657",
-   "risultati": "2027-03-09"
+   "risultati": ""
   },
   "REP.MC": {
    "nome": "Repsol",
@@ -37,11 +37,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-01",
    "prezzo_eur": 28.969999313354492,
-   "var_giorno": 0.00835362947936491,
-   "percentile": 0.9936590824319284,
+   "var_giorno": 0.0,
+   "percentile": 0.9938271604938271,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": "2027-02-18"
+   "risultati": ""
   },
   "DHER.DE": {
    "nome": "Delivery Hero",
@@ -49,11 +49,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-01",
    "prezzo_eur": 37.25,
-   "var_giorno": 0.006756756756756799,
-   "percentile": 0.9806042521447221,
+   "var_giorno": 0.0,
+   "percentile": 0.9824167601945379,
    "assente": 0,
    "isin": "DE000A2E4K43",
-   "risultati": "2027-03-25"
+   "risultati": ""
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
@@ -61,11 +61,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-01",
    "prezzo_eur": 14640.0,
-   "var_giorno": 0.028089887640449396,
-   "percentile": 0.9858261842596047,
+   "var_giorno": 0.0,
+   "percentile": 0.9938271604938271,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.343181725053213,
   "valore": 2008.882670884398
  },
- "valore": 2021.7973369620395,
+ "valore": 2027.0637830597839,
  "nota": "",
- "valore_prec": 1986.0
+ "valore_prec": 2021.7973369620395
 }
