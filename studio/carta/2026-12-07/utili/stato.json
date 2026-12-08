@@ -1,0 +1,56 @@
+{
+ "inizio": "2026-12-07",
+ "ultima_data": "2026-12-07",
+ "cassa": 2000.0,
+ "capitale": 2000.0,
+ "credito_minus": 0.0,
+ "costi": 0.0,
+ "tasse": 0.0,
+ "posizioni": {},
+ "ordini": [
+  {
+   "tipo": "compra",
+   "ticker": "LOTB.BR",
+   "nome": "Lotus Bakeries",
+   "percentile": 0.9998123123123123,
+   "isin": "BE0003604155",
+   "risultati": "2027-02-05"
+  },
+  {
+   "tipo": "compra",
+   "ticker": "CLDT",
+   "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
+   "percentile": 0.9992492492492493,
+   "isin": "US16208T1025",
+   "risultati": "2027-02-24"
+  },
+  {
+   "tipo": "compra",
+   "ticker": "CON",
+   "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
+   "percentile": 0.9988738738738738,
+   "isin": "US20603L1026",
+   "risultati": "2027-02-25"
+  },
+  {
+   "tipo": "compra",
+   "ticker": "RPRX",
+   "nome": "Royalty Pharma plc Class A Ordinary Shares ",
+   "percentile": 0.9984984984984985,
+   "isin": "GB00BMVP7Y09",
+   "risultati": "2027-02-10"
+  },
+  {
+   "tipo": "compra",
+   "ticker": "CBC",
+   "nome": "Central Bancompany, Inc. Class A Common Stock",
+   "percentile": 0.9981231231231231,
+   "isin": "",
+   "risultati": "2027-01-26"
+  }
+ ],
+ "rif": null,
+ "valore": 2000.0,
+ "nota": "",
+ "valore_prec": 2000.0
+}

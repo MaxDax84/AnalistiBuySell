@@ -1,54 +1,54 @@
-# Classifica di tutte le azioni comprabili (2673 titoli, al 04/12/2026)
+# Classifica di tutte le azioni comprabili (2471 titoli, al 07/12/2026)
 
 ## I primi 25
 
 | Ticker | Nome | mercato | percentile | prezzo | rend_12m_% | rend_1m_% | volatilita_annua_% | dal_max_52_% | market_cap_M$ |
 |---|---|---|---|---|---|---|---|---|---|
-| IBTA | Ibotta, Inc. Class A Common Stock | USA | 100.0 | 56.9 | 170.3 | -1.7 | 58.5 | -9.8 | 1.368.2 |
-| SPM.MI | Saipem | Italia | 100.0 | 5.1 | 89.9 | 19.0 | 37.9 | -1.7 |  |
-| SLN | Silence Therapeutics Plc American Depository Share | USA | 99.9 | 20.0 | 212.0 | 1.2 | 260.9 | -0.3 | 1.242.2 |
-| ERAS | Erasca, Inc. Common Stock | USA | 99.9 | 19.1 | 268.6 | 43.9 | 75.5 | -15.0 | 6.568.1 |
-| ABCL | AbCellera Biologics Inc. Common Shares | USA | 99.9 | 12.5 | 207.5 | 12.0 | 73.5 | -15.9 | 3.961.9 |
-| IBRX | ImmunityBio, Inc. Common Stock | USA | 99.8 | 5.4 | 239.4 | -32.8 | 87.5 | -53.4 | 5.936.1 |
-| ECO | Okeanis Eco Tankers Corp. Common Stock | USA | 99.8 | 80.2 | 164.8 | 7.9 | 62.0 | -13.8 | 3.124.0 |
-| MRNA | Moderna, Inc. Common Stock | USA | 99.7 | 253.3 | 719.6 | 4.9 | 89.6 | -5.8 | 99.544.9 |
-| REP.MC | Repsol | Spagna | 99.7 | 29.0 | 101.7 | -4.1 | 36.4 | -8.1 |  |
-| ELVN | Enliven Therapeutics, Inc. Common Stock | USA | 99.7 | 53.8 | 165.7 | 20.2 | 55.6 | -12.0 | 3.936.6 |
-| MU | Micron Technology, Inc. Common Stock | USA | 99.6 | 727.1 | 172.5 | 10.8 | 92.0 | -40.1 | 861.795.4 |
-| MXL | MaxLinear, Inc. Common Stock | USA | 99.6 | 46.4 | 154.5 | 4.7 | 132.5 | -63.8 | 4.669.2 |
-| KOD | Kodiak Sciences Inc Common Stock | USA | 99.6 | 119.0 | 282.3 | 30.8 | 370.2 | -1.7 | 7.927.2 |
-| CDNA | CareDx, Inc. Common Stock | USA | 99.5 | 83.2 | 271.3 | 9.1 | 76.4 | -5.9 | 4.454.1 |
-| DRTS | Alpha Tau Medical Ltd. Ordinary Shares | USA | 99.5 | 12.3 | 163.4 | -7.8 | 51.4 | -20.9 | 1.107.9 |
-| PURR | Hyperliquid Strategies Inc Common Stock | USA | 99.4 | 7.4 | 150.3 | -15.3 | 101.2 | -47.3 | 2.083.1 |
-| NLST | Netlist, Inc. Common Stock | USA | 99.4 | 5.7 | 558.2 | 8.7 | 120.5 | -19.2 | 2.079.9 |
-| ORKA | Oruka Therapeutics, Inc. Common Stock | USA | 99.4 | 105.1 | 218.2 | 9.4 | 56.6 | -7.1 | 7.106.4 |
-| KRSA | Korsana Biosciences, Inc. Common Stock | USA | 99.3 | 45.1 | 187.9 | 48.2 | 84.9 | 0.0 | 1.938.7 |
-| ATEX | Anterix Inc. Common Stock | USA | 99.3 | 115.1 | 197.9 | 67.9 | 87.2 | 0.0 | 2.157.6 |
-| SNDK | Sandisk Corporation Common Stock | USA | 99.3 | 102.5 | 291.1 | 1.6 | 109.4 | -64.9 | 129.558.9 |
-| JEN.DE | Jenoptik | Germania | 99.2 | 38.6 | 86.2 | 10.2 | 70.1 | -18.7 |  |
-| ETON | Eton Pharmaceuticals, Inc. Common Stock | USA | 99.2 | 72.2 | 182.3 | 53.0 | 75.2 | 0.0 | 1.946.6 |
-| LOTB.BR | Lotus Bakeries | Belgio | 99.1 | 14.640.0 | 90.6 | 4.0 | 18.7 | 0.0 |  |
-| IOVA | Iovance Biotherapeutics, Inc. Common Stock | USA | 99.1 | 7.2 | 251.8 | -7.5 | 119.6 | -51.8 | 3.328.8 |
+| DRTS | Alpha Tau Medical Ltd. Ordinary Shares | USA | 100.0 | 12.0 | 168.5 | -12.3 | 51.5 | -22.4 | 1.113.0 |
+| SLN | Silence Therapeutics Plc American Depository Share | USA | 100.0 | 20.0 | 198.9 | 1.1 | 260.9 | -0.3 | 1.241.3 |
+| SLS | SELLAS Life Sciences Group, Inc. Common Stock | USA | 99.9 | 17.3 | 312.7 | 105.1 | 336.4 | -9.8 | 3.524.7 |
+| IOVA | Iovance Biotherapeutics, Inc. Common Stock | USA | 99.9 | 6.9 | 272.2 | -14.4 | 118.8 | -53.7 | 3.192.3 |
+| ABSI | Absci Corporation Common Stock | USA | 99.8 | 10.9 | 200.0 | 6.7 | 113.6 | -10.3 | 1.877.7 |
+| SPM.MI | Saipem | Italia | 99.8 | 5.0 | 88.8 | 17.6 | 37.3 | -3.3 |  |
+| IBTA | Ibotta, Inc. Class A Common Stock | USA | 99.8 | 57.0 | 176.5 | -1.9 | 58.3 | -9.5 | 1.335.4 |
+| AXTI | AXT Inc Common Stock | USA | 99.7 | 33.7 | 162.2 | -13.3 | 141.6 | -76.1 | 2.216.2 |
+| ATEX | Anterix Inc. Common Stock | USA | 99.7 | 110.9 | 244.4 | 49.1 | 86.7 | -3.6 | 2.184.0 |
+| ERAS | Erasca, Inc. Common Stock | USA | 99.6 | 18.8 | 320.1 | 30.4 | 75.6 | -16.4 | 6.598.0 |
+| LOTB.BR | Lotus Bakeries | Belgio | 99.6 | 14.880.0 | 88.0 | 5.8 | 18.7 | 0.0 |  |
+| DFTX | Definium Therapeutics, Inc. Common Shares | USA | 99.6 | 34.6 | 175.4 | 4.1 | 67.4 | -28.5 | 4.740.8 |
+| REP.MC | Repsol | Spagna | 99.5 | 28.8 | 101.0 | -3.8 | 36.3 | -8.8 |  |
+| KRSA | Korsana Biosciences, Inc. Common Stock | USA | 99.5 | 43.7 | 177.2 | 40.8 | 85.1 | -3.0 | 1.993.6 |
+| TWST | Twist Bioscience Corporation Common Stock | USA | 99.4 | 108.8 | 288.8 | -10.0 | 106.9 | -46.9 | 7.415.8 |
+| MRNA | Moderna, Inc. Common Stock | USA | 99.4 | 258.4 | 749.6 | 1.7 | 89.6 | -3.9 | 104.537.9 |
+| ORKA | Oruka Therapeutics, Inc. Common Stock | USA | 99.4 | 99.6 | 241.7 | -3.1 | 57.2 | -11.9 | 6.759.9 |
+| MU | Micron Technology, Inc. Common Stock | USA | 99.3 | 678.1 | 190.9 | -1.7 | 92.4 | -44.1 | 767.426.1 |
+| KOD | Kodiak Sciences Inc Common Stock | USA | 99.3 | 116.4 | 331.4 | 17.2 | 370.4 | -3.9 | 7.604.8 |
+| AGL | agilon health, inc. Common Stock | USA | 99.2 | 103.3 | 584.1 | -8.9 | 80.3 | -20.4 | 1.733.3 |
+| BAND | Bandwidth Inc. Class A Common Stock | USA | 99.2 | 38.9 | 171.5 | -3.6 | 97.3 | -50.4 | 1.260.4 |
+| ETON | Eton Pharmaceuticals, Inc. Common Stock | USA | 99.2 | 61.5 | 254.0 | 9.0 | 81.4 | -14.7 | 1.774.1 |
+| TXG | 10x Genomics, Inc. Class A Common Stock | USA | 99.1 | 59.7 | 276.1 | 0.7 | 94.8 | -39.0 | 7.848.6 |
+| PURR | Hyperliquid Strategies Inc Common Stock | USA | 99.1 | 7.1 | 172.9 | -19.1 | 101.3 | -49.4 | 1.980.6 |
+| SYRE | Spyre Therapeutics, Inc. Common Stock | USA | 99.0 | 102.0 | 211.5 | -1.8 | 62.4 | -6.4 | 9.687.8 |
 
 ## I primi 15 europei
 
 | Ticker | Nome | mercato | percentile | prezzo | rend_12m_% | rend_1m_% | volatilita_annua_% | dal_max_52_% |
 |---|---|---|---|---|---|---|---|---|
-| SPM.MI | Saipem | Italia | 100.0 | 5.1 | 89.9 | 19.0 | 37.9 | -1.7 |
-| REP.MC | Repsol | Spagna | 99.7 | 29.0 | 101.7 | -4.1 | 36.4 | -8.1 |
-| JEN.DE | Jenoptik | Germania | 99.2 | 38.6 | 86.2 | 10.2 | 70.1 | -18.7 |
-| LOTB.BR | Lotus Bakeries | Belgio | 99.1 | 14.640.0 | 90.6 | 4.0 | 18.7 | 0.0 |
-| DHER.DE | Delivery Hero | Germania | 98.2 | 37.2 | 72.8 | 0.8 | 9.8 | -5.3 |
-| EVK.DE | Evonik | Germania | 98.2 | 19.1 | 72.7 | -11.3 | 42.5 | -13.6 |
-| DSFIR.AS | DSM Firmenich AG | Paesi Bassi | 98.2 | 111.8 | 72.6 | -1.4 | 26.2 | -1.4 |
-| AIXA.DE | Aixtron | Germania | 98.1 | 29.5 | 72.0 | 2.0 | 82.1 | -51.2 |
-| STMMI.MI | STMicroelectronics | Italia | 97.8 | 41.3 | 67.7 | 11.2 | 64.2 | -40.4 |
-| STMPA.PA | STMicroelectronics | Francia | 97.8 | 41.2 | 67.5 | 11.2 | 64.1 | -40.5 |
-| ENI.MI | Eni | Italia | 97.5 | 25.0 | 64.6 | -0.2 | 24.0 | -8.5 |
-| MB.MI | Mediobanca | Italia | 97.3 | 26.1 | 61.8 | -0.1 | 27.7 | -10.1 |
-| ITH.L | Ithaca Energy | Regno Unito | 97.0 | 242.0 | 58.4 | -5.0 | 39.1 | -22.6 |
-| TPRO.MI | Technoprobe | Italia | 96.7 | 20.3 | 56.9 | -1.3 | 74.7 | -46.8 |
-| ERF.PA | Eurofins Scientific | Francia | 96.6 | 89.5 | 56.2 | 0.5 | 22.2 | -0.0 |
+| SPM.MI | Saipem | Italia | 99.8 | 5.0 | 88.8 | 17.6 | 37.3 | -3.3 |
+| LOTB.BR | Lotus Bakeries | Belgio | 99.6 | 14.880.0 | 88.0 | 5.8 | 18.7 | 0.0 |
+| REP.MC | Repsol | Spagna | 99.5 | 28.8 | 101.0 | -3.8 | 36.3 | -8.8 |
+| JEN.DE | Jenoptik | Germania | 99.0 | 37.2 | 88.1 | 4.0 | 68.2 | -21.5 |
+| AIXA.DE | Aixtron | Germania | 98.7 | 28.7 | 79.2 | -5.7 | 79.1 | -52.5 |
+| EVK.DE | Evonik | Germania | 98.1 | 19.1 | 70.9 | -9.3 | 42.5 | -13.3 |
+| DSFIR.AS | DSM Firmenich AG | Paesi Bassi | 98.0 | 113.4 | 69.0 | 3.3 | 26.0 | 0.0 |
+| STMPA.PA | STMicroelectronics | Francia | 98.0 | 39.8 | 68.7 | 5.8 | 63.0 | -42.5 |
+| STMMI.MI | STMicroelectronics | Italia | 97.9 | 39.8 | 68.7 | 5.6 | 63.3 | -42.6 |
+| DHER.DE | Delivery Hero | Germania | 97.9 | 37.3 | 68.0 | 0.9 | 9.8 | -5.1 |
+| ENI.MI | Eni | Italia | 97.7 | 24.3 | 63.2 | 0.1 | 24.1 | -9.3 |
+| MB.MI | Mediobanca | Italia | 97.3 | 25.7 | 60.3 | -1.7 | 27.1 | -11.4 |
+| TEN.MI | Tenaris | Italia | 97.2 | 26.7 | 59.3 | 2.5 | 32.5 | -1.4 |
+| TPRO.MI | Technoprobe | Italia | 97.1 | 19.5 | 58.9 | -6.2 | 73.1 | -48.9 |
+| BAYN.DE | Bayer | Germania | 96.5 | 55.2 | 54.8 | -0.6 | 34.4 | -3.2 |
 
 ## Il tuo portafoglio
 
