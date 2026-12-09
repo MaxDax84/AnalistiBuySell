@@ -1,0 +1,6 @@
+data,tipo,ticker,quantita,prezzo_eur,importo_eur,costo_eur,imposta_eur,guadagno_eur
+2026-12-08,compra,IRDM,9.375,42.3678,400.0,2.8,0.0,0.0
+2026-12-08,compra,LOTB.BR,0.0264,15060.0,400.0,2.8,0.0,0.0
+2026-12-08,compra,REP.MC,13.8833,28.61,400.0,2.8,0.0,0.0
+2026-12-08,compra,SPM.MI,79.6471,4.987,400.0,2.8,0.0,0.0
+2026-12-08,compra,RNG,5.5411,71.6831,400.0,2.8,0.0,0.0

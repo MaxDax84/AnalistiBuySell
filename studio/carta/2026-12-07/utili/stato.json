@@ -1,56 +1,79 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-07",
- "cassa": 2000.0,
+ "ultima_data": "2026-12-08",
+ "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
- "costi": 0.0,
+ "costi": 14.0,
  "tasse": 0.0,
- "posizioni": {},
- "ordini": [
-  {
-   "tipo": "compra",
-   "ticker": "LOTB.BR",
+ "posizioni": {
+  "LOTB.BR": {
    "nome": "Lotus Bakeries",
-   "percentile": 0.9998123123123123,
+   "q": 0.02637450199203187,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 15060.0,
+   "var_giorno": 0.0,
+   "percentile": 0.9998246229393195,
+   "assente": 0,
    "isin": "BE0003604155",
    "risultati": "2027-02-05"
   },
-  {
-   "tipo": "compra",
-   "ticker": "CLDT",
+  "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
-   "percentile": 0.9992492492492493,
+   "q": 26.378387113687644,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 15.057781898799053,
+   "var_giorno": 0.0,
+   "percentile": 0.9992984917572781,
+   "assente": 0,
    "isin": "US16208T1025",
    "risultati": "2027-02-24"
   },
-  {
-   "tipo": "compra",
-   "ticker": "CON",
+  "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
-   "percentile": 0.9988738738738738,
+   "q": 9.88585659733897,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 40.17861235281488,
+   "var_giorno": 0.0,
+   "percentile": 0.9989477376359173,
+   "assente": 0,
    "isin": "US20603L1026",
    "risultati": "2027-02-25"
   },
-  {
-   "tipo": "compra",
-   "ticker": "RPRX",
+  "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
-   "percentile": 0.9984984984984985,
+   "q": 6.040204673268422,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 65.75936106235795,
+   "var_giorno": 0.0,
+   "percentile": 0.9985969835145563,
+   "assente": 0,
    "isin": "GB00BMVP7Y09",
    "risultati": "2027-02-10"
   },
-  {
-   "tipo": "compra",
-   "ticker": "CBC",
+  "CBC": {
    "nome": "Central Bancompany, Inc. Class A Common Stock",
-   "percentile": 0.9981231231231231,
+   "q": 12.644632500571367,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 31.4125380853933,
+   "var_giorno": 0.0,
+   "percentile": 0.9978954752718344,
+   "assente": 0,
    "isin": "",
    "risultati": "2027-01-26"
   }
- ],
- "rif": null,
- "valore": 2000.0,
+ },
+ "ordini": [],
+ "rif": {
+  "q": 15.608610567514678,
+  "valore": 1994.0
+ },
+ "valore": 1986.0,
  "nota": "",
  "valore_prec": 2000.0
 }

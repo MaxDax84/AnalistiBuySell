@@ -1,56 +1,79 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-07",
- "cassa": 2000.0,
+ "ultima_data": "2026-12-08",
+ "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
- "costi": 0.0,
+ "costi": 14.0,
  "tasse": 0.0,
- "posizioni": {},
- "ordini": [
-  {
-   "tipo": "compra",
-   "ticker": "IRDM",
+ "posizioni": {
+  "IRDM": {
    "nome": "Iridium Communications Inc Common Stock",
-   "percentile": 0.9939295831647107,
+   "q": 9.375037045463221,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 42.3678325828284,
+   "var_giorno": 0.0,
+   "percentile": 0.993413624388408,
+   "assente": 0,
    "isin": "US46269C1027",
    "risultati": "2027-02-11"
   },
-  {
-   "tipo": "compra",
-   "ticker": "LOTB.BR",
+  "LOTB.BR": {
    "nome": "Lotus Bakeries",
-   "percentile": 0.9939295831647107,
+   "q": 0.02637450199203187,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 15060.0,
+   "var_giorno": 0.0,
+   "percentile": 0.9864508844561536,
+   "assente": 0,
    "isin": "BE0003604155",
    "risultati": "2027-02-05"
   },
-  {
-   "tipo": "compra",
-   "ticker": "REP.MC",
+  "REP.MC": {
    "nome": "Repsol",
-   "percentile": 0.9939295831647107,
+   "q": 13.883257306058448,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 28.610000610351562,
+   "var_giorno": 0.0,
+   "percentile": 0.993413624388408,
+   "assente": 0,
    "isin": "ES0173516115",
    "risultati": "2027-02-18"
   },
-  {
-   "tipo": "compra",
-   "ticker": "SPM.MI",
+  "SPM.MI": {
    "nome": "Saipem",
-   "percentile": 0.9939295831647107,
+   "q": 79.64708259705003,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 4.986999988555908,
+   "var_giorno": 0.0,
+   "percentile": 0.993413624388408,
+   "assente": 0,
    "isin": "IT0005495657",
    "risultati": "2027-03-09"
   },
-  {
-   "tipo": "compra",
-   "ticker": "RNG",
+  "RNG": {
    "nome": "RingCentral, Inc. Class A Common Stock",
-   "percentile": 0.9870497774180493,
+   "q": 5.541052450887914,
+   "costo_eur": 400.0,
+   "data": "2026-12-08",
+   "prezzo_eur": 71.68313303664027,
+   "var_giorno": 0.0,
+   "percentile": 0.9815581482875423,
+   "assente": 0,
    "isin": "US76680R2067",
    "risultati": "2027-02-18"
   }
- ],
- "rif": null,
- "valore": 2000.0,
+ },
+ "ordini": [],
+ "rif": {
+  "q": 15.608610567514678,
+  "valore": 1994.0
+ },
+ "valore": 1986.0,
  "nota": "",
  "valore_prec": 2000.0
 }
