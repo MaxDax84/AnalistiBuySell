@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-08",
+ "ultima_data": "2026-12-09",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,10 +12,10 @@
    "q": 9.375037045463221,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 42.3678325828284,
-   "var_giorno": 0.0,
-   "percentile": 0.993413624388408,
-   "assente": 0,
+   "prezzo_eur": 42.60068721283851,
+   "var_giorno": 0.005496024125257737,
+   "percentile": null,
+   "assente": 1,
    "isin": "US46269C1027",
    "risultati": "2027-02-11"
   },
@@ -24,10 +24,10 @@
    "q": 0.02637450199203187,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 15060.0,
-   "var_giorno": 0.0,
-   "percentile": 0.9864508844561536,
-   "assente": 0,
+   "prezzo_eur": 15120.0,
+   "var_giorno": 0.003984063745019917,
+   "percentile": null,
+   "assente": 1,
    "isin": "BE0003604155",
    "risultati": "2027-02-05"
   },
@@ -36,9 +36,9 @@
    "q": 13.883257306058448,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 28.610000610351562,
-   "var_giorno": 0.0,
-   "percentile": 0.993413624388408,
+   "prezzo_eur": 27.690000534057617,
+   "var_giorno": -0.03215659058605802,
+   "percentile": 0.9938496583143508,
    "assente": 0,
    "isin": "ES0173516115",
    "risultati": "2027-02-18"
@@ -48,9 +48,9 @@
    "q": 79.64708259705003,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 4.986999988555908,
-   "var_giorno": 0.0,
-   "percentile": 0.993413624388408,
+   "prezzo_eur": 5.25600004196167,
+   "var_giorno": 0.053940255468830856,
+   "percentile": 0.9938496583143508,
    "assente": 0,
    "isin": "IT0005495657",
    "risultati": "2027-03-09"
@@ -60,9 +60,9 @@
    "q": 5.541052450887914,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 71.68313303664027,
-   "var_giorno": 0.0,
-   "percentile": 0.9815581482875423,
+   "prezzo_eur": 69.03170394554957,
+   "var_giorno": -0.03698818646410795,
+   "percentile": 0.9835990888382687,
    "assente": 0,
    "isin": "US76680R2067",
    "risultati": "2027-02-18"
@@ -71,9 +71,9 @@
  "ordini": [],
  "rif": {
   "q": 15.608610567514678,
-  "valore": 1994.0
+  "valore": 2003.5212619729239
  },
- "valore": 1986.0,
+ "valore": 1983.7262549299678,
  "nota": "",
- "valore_prec": 2000.0
+ "valore_prec": 1986.0
 }
