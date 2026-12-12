@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-10",
+ "ultima_data": "2026-12-11",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,21 +12,21 @@
    "q": 0.02637450199203187,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 15020.0,
-   "var_giorno": -0.006613756613756627,
-   "percentile": 0.9998115341123257,
+   "prezzo_eur": 15100.0,
+   "var_giorno": 0.005326231691078487,
+   "percentile": 0.9998246844319776,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "WCCB": {
    "nome": "West Coast Community Bancorp Common Stock",
    "q": 7.36758598689426,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 53.350790999419715,
-   "var_giorno": -0.015771036389202076,
-   "percentile": 0.9998115341123257,
+   "prezzo_eur": 52.49980249837889,
+   "var_giorno": -0.015950813195067304,
+   "percentile": 0.9998246844319776,
    "assente": 0,
    "isin": "US9521701089",
    "risultati": ""
@@ -36,44 +36,44 @@
    "q": 26.378387113687644,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 14.57942795177632,
-   "var_giorno": -0.016633268324359185,
-   "percentile": 0.9992461364493027,
+   "prezzo_eur": 14.588440517008955,
+   "var_giorno": 0.0006181700175373894,
+   "percentile": 0.9992987377279102,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 9.88585659733897,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 40.29540801595986,
-   "var_giorno": -0.005788407515845195,
-   "percentile": 0.998869204673954,
+   "prezzo_eur": 40.0578144734239,
+   "var_giorno": -0.005896293256091423,
+   "percentile": 0.9989481065918654,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 6.040204673268422,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 64.76277415961304,
-   "var_giorno": -0.018393483111535214,
-   "percentile": 0.9984922728986053,
+   "prezzo_eur": 64.29135332807401,
+   "var_giorno": -0.007279194531988109,
+   "percentile": 0.9985974754558204,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": "2027-02-10"
+   "risultati": ""
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.608610567514678,
-  "valore": 1982.9179007871744
+  "valore": 1977.454910905394
  },
- "valore": 1963.3283907952061,
+ "valore": 1954.2100629341837,
  "nota": "",
- "valore_prec": 1988.418550608621
+ "valore_prec": 1963.3283907952061
 }

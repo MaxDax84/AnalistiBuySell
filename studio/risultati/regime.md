@@ -6,13 +6,13 @@ Riferimento 'sempre investito': 1 mese +0.8% (positivo 64%), 3 mesi +2.4% (posit
 
 ## Lettura di oggi
 
-Lettura al 11/12/2026: S&P 500 7,047 (-9.9% dal massimo di 1 anno, MM200 7,383), VIX 25.6, spread HY 3.65 (+0.97 in 60 gg), HYG -1.8% in 60 gg, curva 10a-3m +0.57, sussidi +0% dal minimo, EPU al 97° percentile, GPR al 42°
+Lettura al 11/12/2026: S&P 500 7,066 (-9.6% dal massimo di 1 anno, MM200 7,383), VIX 23.2, spread HY 3.76 (+1.08 in 60 gg), HYG -1.6% in 60 gg, curva 10a-3m +0.51, sussidi +0% dal minimo, EPU al 97° percentile, GPR al 42°
   - Tendenza (prezzo vs media 200 giorni): **sotto MM200**
   - Momentum 12 mesi: **12 mesi positivi**
   - Paura (VIX): **VIX 20-30**
   - Sentiment: struttura a termine del VIX (dal 2006): **normale (VIX sotto il VIX3M)**
   - Sentiment: SKEW, costo della protezione (dal 2000): **SKEW medio**
-  - Sentiment: VVIX, volatilità della volatilità (dal 2007): **VVIX > 110**
+  - Sentiment: VVIX, volatilità della volatilità (dal 2007): **VVIX 90-110**
   - Credito (HYG, variazione 60 gg, dal 2007): **credito tranquillo**
   - Curva dei tassi (10 anni - 3 mesi): **curva normale**
   - Lavoro (sussidi settimanali vs minimo 1 anno): **sussidi vicini ai minimi**
@@ -68,12 +68,12 @@ Lettura al 11/12/2026: S&P 500 7,047 (-9.9% dal massimo di 1 anno, MM200 7,383),
 
 | regola | investito_% | rendimento_annuo_% | peggior_calo_% | peggior_anno_% | anni_meglio_del_sempre_investito | 10.000€_nel_1990 |
 |---|---|---|---|---|---|---|
-| sempre investito | 100.0 | 8.9 | -56.8 | -38.5 | 0/36 | 214.363.9 |
+| sempre investito | 100.0 | 8.9 | -56.8 | -38.5 | 0/36 | 214.960.1 |
 | solo sopra la MM200 | 76.6 | 6.9 | -28.3 | -18.0 | 5/36 | 108.852.6 |
-| solo con 12 mesi positivi | 80.9 | 8.2 | -25.0 | -17.1 | 12/36 | 170.836.3 |
-| solo con VIX < 30 | 92.1 | 6.0 | -56.6 | -25.7 | 7/36 | 81.343.2 |
-| solo senza forte stress del credito | 97.7 | 8.6 | -49.1 | -23.4 | 4/36 | 193.029.8 |
-| solo semaforo VERDE o GIALLO | 92.3 | 7.7 | -47.2 | -28.6 | 12/36 | 144.315.3 |
+| solo con 12 mesi positivi | 80.9 | 8.2 | -25.0 | -17.1 | 12/36 | 171.311.5 |
+| solo con VIX < 30 | 92.1 | 6.0 | -56.6 | -25.7 | 7/36 | 81.569.4 |
+| solo senza forte stress del credito | 97.7 | 8.6 | -49.1 | -23.4 | 4/36 | 193.566.7 |
+| solo semaforo VERDE o GIALLO | 92.3 | 7.7 | -47.2 | -28.6 | 12/36 | 144.716.8 |
 | solo semaforo VERDE | 76.5 | 6.9 | -24.8 | -18.4 | 7/36 | 109.590.2 |
 | sopra MM200 oppure > 20% sotto il massimo | 83.1 | 8.2 | -45.9 | -18.0 | 9/36 | 170.424.6 |
 

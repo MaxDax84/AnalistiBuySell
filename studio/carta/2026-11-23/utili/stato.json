@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-23",
- "ultima_data": "2026-12-10",
+ "ultima_data": "2026-12-11",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 17.088747932270856,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 23.916504048080963,
-   "var_giorno": -0.004301693556650221,
-   "percentile": 0.9913305691669808,
+   "prezzo_eur": 23.406549610125374,
+   "var_giorno": -0.021322281756999018,
+   "percentile": 0.9940392706872371,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
    "q": 0.02861671469740634,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 15020.0,
-   "var_giorno": -0.006613756613756627,
-   "percentile": 0.9998115341123257,
+   "prezzo_eur": 15100.0,
+   "var_giorno": 0.005326231691078487,
+   "percentile": 0.9998246844319776,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.698554840670568,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 14.57942795177632,
-   "var_giorno": -0.016633268324359185,
-   "percentile": 0.9992461364493027,
+   "prezzo_eur": 14.588440517008955,
+   "var_giorno": 0.0006181700175373894,
+   "percentile": 0.9992987377279102,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.111966456223428,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 40.29540801595986,
-   "var_giorno": -0.005788407515845195,
-   "percentile": 0.998869204673954,
+   "prezzo_eur": 40.0578144734239,
+   "var_giorno": -0.005896293256091423,
+   "percentile": 0.9989481065918654,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "EVK.DE": {
    "nome": "Evonik",
    "q": 21.52845439431397,
    "costo_eur": 400.0,
    "data": "2026-11-25",
-   "prezzo_eur": 18.799999237060547,
-   "var_giorno": -0.015706865885732224,
-   "percentile": 0.9834150018846589,
+   "prezzo_eur": 18.309999465942383,
+   "var_giorno": -0.026063818670387207,
+   "percentile": 0.9835203366058906,
    "assente": 0,
    "isin": "DE000EVNK013",
-   "risultati": "2027-03-04"
+   "risultati": ""
   }
  },
  "ordini": [],
  "rif": {
   "q": 16.004495213180927,
-  "valore": 2033.211086535058
+  "valore": 2027.6095376313663
  },
- "valore": 2054.555988907134,
+ "valore": 2035.4290026100316,
  "nota": "",
- "valore_prec": 2074.844855430651
+ "valore_prec": 2054.555988907134
 }

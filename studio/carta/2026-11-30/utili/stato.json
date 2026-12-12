@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-10",
+ "ultima_data": "2026-12-11",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 0.027131147540983606,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 15020.0,
-   "var_giorno": -0.006613756613756627,
-   "percentile": 0.9998115341123257,
+   "prezzo_eur": 15100.0,
+   "var_giorno": 0.005326231691078487,
+   "percentile": 0.9998246844319776,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.149531600116102,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 14.57942795177632,
-   "var_giorno": -0.016633268324359185,
-   "percentile": 0.9992461364493027,
+   "prezzo_eur": 14.588440517008955,
+   "var_giorno": 0.0006181700175373894,
+   "percentile": 0.9992987377279102,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.022786204594272,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 40.29540801595986,
-   "var_giorno": -0.005788407515845195,
-   "percentile": 0.998869204673954,
+   "prezzo_eur": 40.0578144734239,
+   "var_giorno": -0.005896293256091423,
+   "percentile": 0.9989481065918654,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 5.944357745750385,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 64.76277415961304,
-   "var_giorno": -0.018393483111535214,
-   "percentile": 0.9984922728986053,
+   "prezzo_eur": 64.29135332807401,
+   "var_giorno": -0.007279194531988109,
+   "percentile": 0.9985974754558204,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": "2027-02-10"
+   "risultati": ""
   },
   "PAGP": {
    "nome": "Plains GP Holdings, L.P. Class A Units representing Limited ",
    "q": 16.580905937248083,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 23.916504048080963,
-   "var_giorno": -0.004301693556650221,
-   "percentile": 0.9913305691669808,
+   "prezzo_eur": 23.406549610125374,
+   "var_giorno": -0.021322281756999018,
+   "percentile": 0.9940392706872371,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": "2027-02-05"
+   "risultati": ""
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.229512804890271,
-  "valore": 1934.7573206762954
+  "valore": 1929.4270144329762
  },
- "valore": 1988.737137705823,
+ "valore": 1977.5131665137621,
  "nota": "",
- "valore_prec": 2009.4237800458188
+ "valore_prec": 1988.737137705823
 }
