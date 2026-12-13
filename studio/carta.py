@@ -55,7 +55,8 @@ def settimana(giorno: str) -> tuple[int, int]:
 
 
 def num(v: float, dec: int = 0, segno: bool = False) -> str:
-    t = f"{v:+,.{dec}f}" if segno else f"{v:,.{dec}f}"
+    v = round(v, dec) + 0.0       # il +0.0 toglie lo zero negativo: niente "-0,0"
+    t = f"{v:+,.{dec}f}" if segno and v else f"{v:,.{dec}f}"
     return t.replace(",", "X").replace(".", ",").replace("X", ".")
 
 
@@ -279,36 +280,46 @@ def verdetto() -> str:
         return "n/d"
 
 
-def blocco(i: int, etichetta: str, st: dict) -> list[str]:
+def eseguite_oggi(gruppo: str, nome: str, giorno: str) -> list[dict]:
+    """Acquisti e vendite eseguiti nel giorno indicato (dal registro operazioni.csv del portafoglio)."""
+    f = DIR / gruppo / nome / "operazioni.csv"
+    if not f.exists():
+        return []
+    with f.open(encoding="utf-8") as fh:
+        return [r for r in csv.DictReader(fh) if r["data"] == giorno]
+
+
+def blocco(i: int, etichetta: str, st: dict, eseguite: list[dict]) -> list[str]:
     cap = st["capitale"]
     oggi = date.fromisoformat(st["ultima_data"]) if st.get("ultima_data") else date.today()
-    righe = [f"{NUMERI[i]} {etichetta}"]
+    righe = [f"{NUMERI[i]} {etichetta.split(' (')[0]}"]
     if not st["posizioni"]:
-        righe.append(f"💼 {num(st['valore'])} € in cassa · P&L 0 €")
+        righe.append(f"  Valore {num(st['valore'])} €, tutto in cassa")
     else:
-        pl_g, pl_t = st["valore"] - st["valore_prec"], st["valore"] - cap
-        righe += [f"💼 Valore: {num(st['valore'])} €",
-                  f"{'📈' if pl_g >= 0 else '📉'} Oggi: {num(pl_g, 0, True)} € ({num(100 * pl_g / st['valore_prec'], 1, True)}%)",
-                  f"{'🟢' if pl_t >= 0 else '🔴'} Dall'inizio: {num(pl_t, 0, True)} € ({num(100 * pl_t / cap, 1, True)}%)"]
+        pl = st["valore"] - cap
+        riga = f"  Valore {num(st['valore'])} € ({num(pl, 0, True)} €, {num(100 * pl / cap, 1, True)}%)"
         if st["rif"]:
-            pl_s = st["rif"]["valore"] - cap
-            righe.append(f"🆚 Stessi soldi su {NOME_RIF}: {num(pl_s, 0, True)} € ({num(100 * pl_s / cap, 1, True)}%)")
+            riga += f" · {NOME_RIF} {num(st['rif']['valore'] - cap, 0, True)} €"
+        righe.append(riga)
         for t, p in sorted(st["posizioni"].items(), key=lambda kv: -kv[1]["q"] * kv[1]["prezzo_eur"]):
             tot = p["q"] * p["prezzo_eur"] / p["costo_eur"] - 1
-            perc = (f"{100 * p['percentile']:.0f}°" if p["percentile"] is not None
-                    else "senza prezzi stasera" if p.get("assente") else "fuori classifica")
-            righe.append(f"  {'🟢' if tot >= 0 else '🔴'} {t}{' (' + p['isin'] + ')' if p.get('isin') else ''}: oggi {num(100 * p['var_giorno'], 1, True)}% · "
-                         f"totale {num(100 * tot, 1, True)}% · {perc}" + avviso_risultati(p.get("risultati", ""), oggi))
+            righe.append(f"  {t} {num(100 * tot, 1, True)}%" + (" (senza prezzi stasera)" if p.get("assente") else "")
+                         + avviso_risultati(p.get("risultati", ""), oggi))
         if st["cassa"] >= 1:
-            righe.append(f"  💶 Cassa: {num(st['cassa'])} €")
+            righe.append(f"  Cassa {num(st['cassa'])} €")
+    for r in eseguite:
+        if r["tipo"] == "compra":
+            righe.append(f"  🛒 Comprato oggi {r['ticker']} a {num(float(r['prezzo_eur']), 2)} €")
+        else:
+            righe.append(f"  💸 Venduto oggi {r['ticker']}, risultato {num(float(r['guadagno_eur']), 0, True)} € (prima delle tasse)")
     for o in st["ordini"]:
-        righe.append(f"  {'🛒 COMPRA' if o['tipo'] == 'compra' else '💸 VENDI'} {o['ticker']} · {breve(o['nome'])}"
-                     + (f" · ISIN {o['isin']}" if o.get("isin") else "") + (" · in attesa del prezzo" if o.get("tentativi") else "")
+        righe.append(f"  ➡️ Domani {'compro' if o['tipo'] == 'compra' else 'vendo'} {o['ticker']} · {breve(o['nome'])}"
+                     + (f" · ISIN {o['isin']}" if o.get("isin") else "") + (" (in attesa del prezzo)" if o.get("tentativi") else "")
                      + avviso_risultati(o.get("risultati", ""), oggi))
     if st.get("nota"):
         righe.append(f"  ✋ {st['nota']}")
-    if st["posizioni"] and not st["ordini"] and not st.get("nota"):
-        righe.append("  😴 Nessuna operazione")
+    if not eseguite and not st["ordini"] and not st.get("nota"):
+        righe.append("  Nessuna operazione")
     return righe
 
 
@@ -321,24 +332,26 @@ def messaggio() -> str:
     if not avviati:
         return "📊 Simulazione su carta: non ancora partita."
     primo = stati(avviati[0])
-    a, m, g = (int(x) for x in max(st["ultima_data"] for st in primo.values()).split("-"))
-    giorno = date(a, m, g)
-    righe = [f"📊 Simulazione su carta · {GIORNI[giorno.weekday()]} {giorno:%d/%m/%Y}", f"🚦 Mercato: {verdetto()}",
-             "", f"📅 Prima partenza ({date.fromisoformat(avviati[0]):%d/%m/%Y})"]
+    ultima = max(st["ultima_data"] for st in primo.values())
+    giorno = date.fromisoformat(ultima)
+    righe = [f"📊 Simulazione su carta · {GIORNI[giorno.weekday()]} {giorno:%d/%m/%Y}", f"Mercato: {verdetto()}",
+             "", f"Partenza del {date.fromisoformat(avviati[0]):%d/%m} (la prima), 2.000 € per regola"]
     for i, (n, st) in enumerate(primo.items()):
-        righe += [""] + blocco(i, PORTAFOGLI[n]["etichetta"], st)
+        righe += [""] + blocco(i, PORTAFOGLI[n]["etichetta"], st, eseguite_oggi(avviati[0], n, ultima))
     if len(avviati) > 1:
         # una partenza a settimana: per ogni regola la media del guadagno dall'inizio, e dell'ETF negli stessi giorni
-        tutti = [stati(g) for g in avviati]
-        righe += ["", f"📅 Media delle {len(avviati)} partenze settimanali (guadagno dall'inizio):"]
+        tutti = [(g, stati(g)) for g in avviati]
+        righe += ["", f"Media delle {len(avviati)} partenze (una a settimana), guadagno dall'inizio:"]
         for i, n in enumerate(PORTAFOGLI):
-            attivi = [s[n] for s in tutti if n in s and s[n]["rif"]]      # solo le partenze che hanno già comprato
+            attivi = [(g, s[n]) for g, s in tutti if n in s and s[n]["rif"]]      # solo le partenze che hanno già comprato
             if not attivi:
                 continue
-            pl = sum(st["valore"] - st["capitale"] for st in attivi) / len(attivi)
-            rif = sum(st["rif"]["valore"] - st["capitale"] for st in attivi) / len(attivi)
-            righe.append(f"  {NUMERI[i]} {num(pl, 0, True)} € · {NOME_RIF} {num(rif, 0, True)} € · {'🟢' if pl >= rif else '🔴'} {num(pl - rif, 0, True)} €")
-    righe += ["", "🧪 Solo simulazione: nessun soldo reale. Gli ordini indicati sono eseguiti alla chiusura della prossima seduta."]
+            pl = sum(st["valore"] - st["capitale"] for _, st in attivi) / len(attivi)
+            rif = sum(st["rif"]["valore"] - st["capitale"] for _, st in attivi) / len(attivi)
+            confronto = f"meglio di {num(pl - rif)} €" if pl >= rif else f"peggio di {num(rif - pl)} €"
+            righe.append(f"{NUMERI[i]} {PORTAFOGLI[n]['etichetta'].split(' (')[0]}: {num(pl, 0, True)} € contro {num(rif, 0, True)} € del {NOME_RIF} ({confronto})")
+            righe.append("   " + " · ".join(f"{date.fromisoformat(g):%d/%m} {num(st['valore'] - st['capitale'], 0, True)} €" for g, st in attivi))
+    righe += ["", "Solo simulazione, nessun soldo reale. Gli ordini sono eseguiti alla chiusura della prossima seduta."]
     return "\n".join(righe)
 
 
