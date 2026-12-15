@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-11",
+ "ultima_data": "2026-12-14",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 6.1402002122683905,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 63.05551556784651,
-   "var_giorno": -0.040373830650973996,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 62.865515212522794,
+   "var_giorno": -0.0030132234050054274,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "US76680R2067",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "SPM.MI": {
    "nome": "Saipem",
    "q": 78.52906150850421,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 4.994999885559082,
-   "var_giorno": -0.028210113753496135,
-   "percentile": 0.9826415094339622,
+   "prezzo_eur": 4.960999965667725,
+   "var_giorno": -0.00680679092499159,
+   "percentile": 0.9765772572723839,
    "assente": 0,
    "isin": "IT0005495657",
-   "risultati": ""
+   "risultati": "2027-03-09"
   },
   "REP.MC": {
    "nome": "Repsol",
    "q": 13.825269973153718,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 26.3700008392334,
-   "var_giorno": -0.04213584520449398,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 26.399999618530273,
+   "var_giorno": 0.0011376101001954186,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "DHER.DE": {
    "nome": "Delivery Hero",
    "q": 10.735135135135135,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 37.52000045776367,
-   "var_giorno": -0.0031880694428960688,
-   "percentile": 0.9683018867924529,
+   "prezzo_eur": 37.459999084472656,
+   "var_giorno": -0.00159918370359724,
+   "percentile": 0.9637325273894976,
    "assente": 0,
    "isin": "DE000A2E4K43",
-   "risultati": ""
+   "risultati": "2027-03-25"
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
    "q": 0.027893258426966293,
    "costo_eur": 400.0,
    "data": "2026-12-01",
-   "prezzo_eur": 15100.0,
-   "var_giorno": 0.005326231691078487,
-   "percentile": 0.9803773584905661,
+   "prezzo_eur": 14840.0,
+   "var_giorno": -0.017218543046357615,
+   "percentile": 0.9818662636947487,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.343181725053213,
-  "valore": 1943.8277302059314
+  "valore": 1937.53696951025
  },
- "valore": 1967.9690015487326,
+ "valore": 1956.6507507072706,
  "nota": "",
- "valore_prec": 2010.7391090789802
+ "valore_prec": 1967.9690015487326
 }

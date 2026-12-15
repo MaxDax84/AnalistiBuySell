@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-11",
+ "ultima_data": "2026-12-14",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 9.375037045463221,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 42.44585830349763,
-   "var_giorno": 0.0065813715652103255,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 42.68920719266263,
+   "var_giorno": 0.005733159815617395,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "US46269C1027",
-   "risultati": ""
+   "risultati": "2027-02-11"
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
    "q": 0.02637450199203187,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 15100.0,
-   "var_giorno": 0.005326231691078487,
-   "percentile": 0.9803773584905661,
+   "prezzo_eur": 14840.0,
+   "var_giorno": -0.017218543046357615,
+   "percentile": 0.9818662636947487,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "REP.MC": {
    "nome": "Repsol",
    "q": 13.883257306058448,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 26.3700008392334,
-   "var_giorno": -0.04213584520449398,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 26.399999618530273,
+   "var_giorno": 0.0011376101001954186,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "SPM.MI": {
    "nome": "Saipem",
    "q": 79.64708259705003,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 4.994999885559082,
-   "var_giorno": -0.028210113753496135,
-   "percentile": 0.9826415094339622,
+   "prezzo_eur": 4.960999965667725,
+   "var_giorno": -0.00680679092499159,
+   "percentile": 0.9765772572723839,
    "assente": 0,
    "isin": "IT0005495657",
-   "risultati": ""
+   "risultati": "2027-03-09"
   },
   "RNG": {
    "nome": "RingCentral, Inc. Class A Common Stock",
    "q": 5.541052450887914,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 63.05551556784651,
-   "var_giorno": -0.040373830650973996,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 62.865515212522794,
+   "var_giorno": -0.0030132234050054274,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "US76680R2067",
-   "risultati": ""
+   "risultati": "2027-02-18"
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.608610567514678,
-  "valore": 1977.454910905394
+  "valore": 1971.0553234122738
  },
- "valore": 1909.5190684501054,
+ "valore": 1901.5987871925013,
  "nota": "",
- "valore_prec": 1947.1605591754706
+ "valore_prec": 1909.5190684501054
 }

@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-23",
- "ultima_data": "2026-12-11",
+ "ultima_data": "2026-12-14",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 6.216208431154508,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 63.05551556784651,
-   "var_giorno": -0.040373830650973996,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 62.865515212522794,
+   "var_giorno": -0.0030132234050054274,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "US76680R2067",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "SPM.MI": {
    "nome": "Saipem",
    "q": 91.81691640910553,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 4.994999885559082,
-   "var_giorno": -0.028210113753496135,
-   "percentile": 0.9826415094339622,
+   "prezzo_eur": 4.960999965667725,
+   "var_giorno": -0.00680679092499159,
+   "percentile": 0.9765772572723839,
    "assente": 0,
    "isin": "IT0005495657",
-   "risultati": ""
+   "risultati": "2027-03-09"
   },
   "DHER.DE": {
    "nome": "Delivery Hero",
    "q": 10.969345762019772,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 37.52000045776367,
-   "var_giorno": -0.0031880694428960688,
-   "percentile": 0.9683018867924529,
+   "prezzo_eur": 37.459999084472656,
+   "var_giorno": -0.00159918370359724,
+   "percentile": 0.9637325273894976,
    "assente": 0,
    "isin": "DE000A2E4K43",
-   "risultati": ""
+   "risultati": "2027-03-25"
   },
   "REP.MC": {
    "nome": "Repsol",
    "q": 14.277498359351068,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 26.3700008392334,
-   "var_giorno": -0.04213584520449398,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 26.399999618530273,
+   "var_giorno": 0.0011376101001954186,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "IRDM": {
    "nome": "Iridium Communications Inc Common Stock",
    "q": 10.168263376552243,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 42.44585830349763,
-   "var_giorno": 0.0065813715652103255,
-   "percentile": 0.9918867924528302,
+   "prezzo_eur": 42.68920719266263,
+   "var_giorno": 0.005733159815617395,
+   "percentile": 0.9924442765394786,
    "assente": 0,
    "isin": "US46269C1027",
-   "risultati": ""
+   "risultati": "2027-02-11"
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.736721761561038,
-  "valore": 1993.6853183918988
+  "valore": 1987.2332048400624
  },
- "valore": 2070.2598826638837,
+ "valore": 2068.2016003604067,
  "nota": "",
- "valore_prec": 2115.1205696594575
+ "valore_prec": 2070.2598826638837
 }
