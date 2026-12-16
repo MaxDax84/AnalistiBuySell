@@ -1,56 +1,79 @@
 {
  "inizio": "2026-12-14",
- "ultima_data": "2026-12-14",
- "cassa": 2000.0,
+ "ultima_data": "2026-12-15",
+ "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
- "costi": 0.0,
+ "costi": 14.0,
  "tasse": 0.0,
- "posizioni": {},
- "ordini": [
-  {
-   "tipo": "compra",
-   "ticker": "MPC",
+ "posizioni": {
+  "MPC": {
    "nome": "Marathon Petroleum Corporation Common Stock",
-   "percentile": 0.9924442765394786,
+   "q": 1.2397458900517397,
+   "costo_eur": 400.0,
+   "data": "2026-12-15",
+   "prezzo_eur": 320.38823696638605,
+   "var_giorno": 0.0,
+   "percentile": 0.9850039463299132,
+   "assente": 0,
    "isin": "US56585A1025",
-   "risultati": "2027-02-02"
+   "risultati": ""
   },
-  {
-   "tipo": "compra",
-   "ticker": "IRDM",
+  "IRDM": {
    "nome": "Iridium Communications Inc Common Stock",
-   "percentile": 0.9924442765394786,
+   "q": 9.268473979232933,
+   "costo_eur": 400.0,
+   "data": "2026-12-15",
+   "prezzo_eur": 42.85495119153073,
+   "var_giorno": 0.0,
+   "percentile": 0.9930939226519337,
+   "assente": 0,
    "isin": "US46269C1027",
-   "risultati": "2027-02-11"
+   "risultati": ""
   },
-  {
-   "tipo": "compra",
-   "ticker": "ACHC",
+  "ACHC": {
    "nome": "Acadia Healthcare Company, Inc. Common Stock",
-   "percentile": 0.9924442765394786,
+   "q": 12.546914776507073,
+   "costo_eur": 400.0,
+   "data": "2026-12-15",
+   "prezzo_eur": 31.65718481994633,
+   "var_giorno": 0.0,
+   "percentile": 0.9930939226519337,
+   "assente": 0,
    "isin": "",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
-  {
-   "tipo": "compra",
-   "ticker": "RNG",
+  "RNG": {
    "nome": "RingCentral, Inc. Class A Common Stock",
-   "percentile": 0.9924442765394786,
+   "q": 6.293813145755637,
+   "costo_eur": 400.0,
+   "data": "2026-12-15",
+   "prezzo_eur": 63.10959521698861,
+   "var_giorno": 0.0,
+   "percentile": null,
+   "assente": 1,
    "isin": "US76680R2067",
-   "risultati": "2027-02-18"
+   "risultati": ""
   },
-  {
-   "tipo": "compra",
-   "ticker": "REP.MC",
+  "REP.MC": {
    "nome": "Repsol",
-   "percentile": 0.9924442765394786,
+   "q": 15.30635793149039,
+   "costo_eur": 400.0,
+   "data": "2026-12-15",
+   "prezzo_eur": 25.950000762939453,
+   "var_giorno": 0.0,
+   "percentile": 0.9930939226519337,
+   "assente": 0,
    "isin": "ES0173516115",
-   "risultati": "2027-02-18"
+   "risultati": ""
   }
- ],
- "rif": null,
- "valore": 2000.0,
+ },
+ "ordini": [],
+ "rif": {
+  "q": 16.0379632480786,
+  "valore": 1994.0000000000002
+ },
+ "valore": 1986.0,
  "nota": "",
  "valore_prec": 2000.0
 }

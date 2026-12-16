@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-23",
- "ultima_data": "2026-12-14",
+ "ultima_data": "2026-12-15",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 0.028950437317784256,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 14840.0,
-   "var_giorno": -0.017218543046357615,
-   "percentile": 0.9998251748251749,
+   "prezzo_eur": 14700.0,
+   "var_giorno": -0.009433962264150941,
+   "percentile": 0.9998181156784285,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "PAGP": {
    "nome": "Plains GP Holdings, L.P. Class A Units representing Limited ",
    "q": 16.99096896788653,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 23.31958130454193,
-   "var_giorno": -0.0037155542799790497,
-   "percentile": 0.9954545454545455,
+   "prezzo_eur": 23.410121300749896,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9949072389959985,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.33562765005629,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 14.084470600536992,
-   "var_giorno": -0.034545838939012974,
-   "percentile": 0.9993006993006993,
+   "prezzo_eur": 14.139154597565508,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9992724627137141,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "MPC": {
    "nome": "Marathon Petroleum Corporation Common Stock",
    "q": 1.219928213237966,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 319.14911695554343,
-   "var_giorno": -0.012204018602327782,
-   "percentile": 0.9982517482517482,
+   "prezzo_eur": 320.38823696638605,
+   "var_giorno": 0.003882573834647962,
+   "percentile": 0.9981811567842852,
    "assente": 0,
    "isin": "US56585A1025",
-   "risultati": "2027-02-02"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.017796732511133,
    "costo_eur": 400.0,
    "data": "2026-11-24",
-   "prezzo_eur": 39.87045770595132,
-   "var_giorno": -0.0046771589996974505,
-   "percentile": 0.9989510489510489,
+   "prezzo_eur": 40.02525770181589,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9989086940705711,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.736721761561038,
-  "valore": 1987.2332048400624
+  "valore": 1956.546645429682
  },
- "valore": 1999.6077690043944,
+ "valore": 2001.6502837805945,
  "nota": "",
- "valore_prec": 2029.0759988535906
+ "valore_prec": 1999.6077690043944
 }

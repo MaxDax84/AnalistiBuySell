@@ -1,12 +1,12 @@
 # Indicatore di regime: quando conviene essere investiti
 
-S&P 500 dal 02/01/1990 al 15/12/2026 (9310 giorni di borsa). Per ogni condizione: rendimento medio dell'indice nei mesi successivi, differenza rispetto allo stare sempre investito, quota di esiti positivi, e in quanti decenni il segno della differenza a 6 mesi è lo stesso.
+S&P 500 dal 02/01/1990 al 16/12/2026 (9310 giorni di borsa). Per ogni condizione: rendimento medio dell'indice nei mesi successivi, differenza rispetto allo stare sempre investito, quota di esiti positivi, e in quanti decenni il segno della differenza a 6 mesi è lo stesso.
 
 Riferimento 'sempre investito': 1 mese +0.8% (positivo 64%), 3 mesi +2.4% (positivo 70%), 6 mesi +4.9% (positivo 73%), 12 mesi +10.2% (positivo 79%)
 
 ## Lettura di oggi
 
-Lettura al 15/12/2026: S&P 500 6,969 (-10.9% dal massimo di 1 anno, MM200 7,384), VIX 25.2, spread HY 3.80 (+1.12 in 60 gg), HYG -1.8% in 60 gg, curva 10a-3m +0.47, sussidi +0% dal minimo, EPU al 96° percentile, GPR al 35°
+Lettura al 16/12/2026: S&P 500 6,985 (-10.7% dal massimo di 1 anno, MM200 7,384), VIX 24.2, spread HY 3.85 (+1.17 in 60 gg), HYG -1.8% in 60 gg, curva 10a-3m +0.45, sussidi +0% dal minimo, EPU al 95° percentile, GPR al 35°
   - Tendenza (prezzo vs media 200 giorni): **sotto MM200**
   - Momentum 12 mesi: **12 mesi positivi**
   - Paura (VIX): **VIX 20-30**
@@ -68,12 +68,12 @@ Lettura al 15/12/2026: S&P 500 6,969 (-10.9% dal massimo di 1 anno, MM200 7,384)
 
 | regola | investito_% | rendimento_annuo_% | peggior_calo_% | peggior_anno_% | anni_meglio_del_sempre_investito | 10.000€_nel_1990 |
 |---|---|---|---|---|---|---|
-| sempre investito | 100.0 | 8.9 | -56.8 | -38.5 | 0/36 | 211.989.8 |
+| sempre investito | 100.0 | 8.9 | -56.8 | -38.5 | 0/36 | 212.478.1 |
 | solo sopra la MM200 | 76.6 | 6.9 | -28.3 | -18.0 | 6/36 | 108.852.6 |
-| solo con 12 mesi positivi | 80.9 | 8.2 | -25.0 | -17.1 | 12/36 | 168.944.3 |
-| solo con VIX < 30 | 92.1 | 6.0 | -56.6 | -25.7 | 7/36 | 80.442.3 |
-| solo senza forte stress del credito | 97.7 | 8.5 | -49.1 | -23.4 | 4/36 | 190.892.0 |
-| solo semaforo VERDE o GIALLO | 92.3 | 7.7 | -47.2 | -28.6 | 12/36 | 142.717.1 |
+| solo con 12 mesi positivi | 80.9 | 8.2 | -25.0 | -17.1 | 12/36 | 169.333.4 |
+| solo con VIX < 30 | 92.1 | 6.0 | -56.6 | -25.7 | 7/36 | 80.627.6 |
+| solo senza forte stress del credito | 97.7 | 8.6 | -49.1 | -23.4 | 4/36 | 191.331.7 |
+| solo semaforo VERDE o GIALLO | 92.3 | 7.7 | -47.2 | -28.6 | 12/36 | 143.045.8 |
 | solo semaforo VERDE | 76.5 | 6.9 | -24.8 | -18.4 | 8/36 | 109.590.2 |
 | sopra MM200 oppure > 20% sotto il massimo | 83.1 | 8.2 | -45.9 | -18.0 | 10/36 | 170.424.6 |
 

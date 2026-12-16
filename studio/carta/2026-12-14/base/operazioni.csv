@@ -1,0 +1,6 @@
+data,tipo,ticker,quantita,prezzo_eur,importo_eur,costo_eur,imposta_eur,guadagno_eur
+2026-12-15,compra,MPC,1.2397,320.3882,400.0,2.8,0.0,0.0
+2026-12-15,compra,IRDM,9.2685,42.855,400.0,2.8,0.0,0.0
+2026-12-15,compra,ACHC,12.5469,31.6572,400.0,2.8,0.0,0.0
+2026-12-15,compra,RNG,6.2938,63.1096,400.0,2.8,0.0,0.0
+2026-12-15,compra,REP.MC,15.3064,25.95,400.0,2.8,0.0,0.0

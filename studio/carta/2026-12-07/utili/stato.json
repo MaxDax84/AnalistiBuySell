@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-14",
+ "ultima_data": "2026-12-15",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,68 +12,68 @@
    "q": 0.02637450199203187,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 14840.0,
-   "var_giorno": -0.017218543046357615,
-   "percentile": 0.9998251748251749,
+   "prezzo_eur": 14700.0,
+   "var_giorno": -0.009433962264150941,
+   "percentile": 0.9998181156784285,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": "2027-02-05"
+   "risultati": ""
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 26.378387113687644,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 14.084470600536992,
-   "var_giorno": -0.034545838939012974,
-   "percentile": 0.9993006993006993,
+   "prezzo_eur": 14.139154597565508,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9992724627137141,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": "2027-02-24"
+   "risultati": ""
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 9.88585659733897,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 39.87045770595132,
-   "var_giorno": -0.0046771589996974505,
-   "percentile": 0.9989510489510489,
+   "prezzo_eur": 40.02525770181589,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9989086940705711,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": "2027-02-25"
+   "risultati": ""
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 6.040204673268422,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 63.70000750520639,
-   "var_giorno": -0.00919790597422987,
-   "percentile": 0.9986013986013986,
+   "prezzo_eur": 63.947327487612995,
+   "var_giorno": 0.003882573834648184,
+   "percentile": 0.9985449254274281,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": "2027-02-10"
+   "risultati": ""
   },
   "CBC": {
    "nome": "Central Bancompany, Inc. Class A Common Stock",
    "q": 12.644632500571367,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 30.932057986175167,
-   "var_giorno": 0.017076440880424926,
-   "percentile": 0.9958041958041958,
+   "prezzo_eur": 31.052153985164107,
+   "var_giorno": 0.003882573834647962,
+   "percentile": 0.9952710076391416,
    "assente": 0,
    "isin": "",
-   "risultati": "2027-01-26"
+   "risultati": ""
   }
  },
  "ordini": [],
  "rif": {
   "q": 15.608610567514678,
-  "valore": 1971.0553234122738
+  "valore": 1940.6185804393194
  },
- "valore": 1932.9624434471034,
+ "valore": 1935.2552524566759,
  "nota": "",
- "valore_prec": 1951.9708838186752
+ "valore_prec": 1932.9624434471034
 }
