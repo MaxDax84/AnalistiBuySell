@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-15",
+ "ultima_data": "2026-12-16",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -13,59 +13,59 @@
    "costo_eur": 400.0,
    "data": "2026-12-08",
    "prezzo_eur": 14700.0,
-   "var_giorno": -0.009433962264150941,
-   "percentile": 0.9998181156784285,
+   "var_giorno": 0.0,
+   "percentile": 0.9998249299719888,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 26.378387113687644,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 14.139154597565508,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9992724627137141,
+   "prezzo_eur": 12.082200962991662,
+   "var_giorno": -0.14547925198639633,
+   "percentile": 0.9998249299719888,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": ""
+   "risultati": "2027-02-24"
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 9.88585659733897,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 40.02525770181589,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9989086940705711,
+   "prezzo_eur": 39.40656455898631,
+   "var_giorno": -0.015457568004652922,
+   "percentile": 0.9989495798319328,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": ""
+   "risultati": "2027-02-25"
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 6.040204673268422,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 63.947327487612995,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9985449254274281,
+   "prezzo_eur": 62.22333212310313,
+   "var_giorno": -0.026959615549904226,
+   "percentile": 0.9985994397759104,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": ""
+   "risultati": "2027-02-10"
   },
   "CBC": {
    "nome": "Central Bancompany, Inc. Class A Common Stock",
    "q": 12.644632500571367,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 31.052153985164107,
-   "var_giorno": 0.003882573834647962,
-   "percentile": 0.9952710076391416,
+   "prezzo_eur": 31.08843318692761,
+   "var_giorno": 0.001168331246226506,
+   "percentile": 0.9954481792717087,
    "assente": 0,
    "isin": "",
-   "risultati": ""
+   "risultati": "2027-01-29"
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.608610567514678,
   "valore": 1940.6185804393194
  },
- "valore": 1935.2552524566759,
+ "valore": 1864.925273837518,
  "nota": "",
- "valore_prec": 1932.9624434471034
+ "valore_prec": 1935.2552524566759
 }

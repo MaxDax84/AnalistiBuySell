@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-07",
- "ultima_data": "2026-12-15",
+ "ultima_data": "2026-12-16",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,12 +12,12 @@
    "q": 9.375037045463221,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 42.85495119153073,
-   "var_giorno": 0.003882573834647962,
-   "percentile": 0.9930939226519337,
+   "prezzo_eur": 45.03872673884543,
+   "var_giorno": 0.05095736867263723,
+   "percentile": 0.9935776350585569,
    "assente": 0,
    "isin": "US46269C1027",
-   "risultati": ""
+   "risultati": "2027-02-11"
   },
   "LOTB.BR": {
    "nome": "Lotus Bakeries",
@@ -25,11 +25,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-08",
    "prezzo_eur": 14700.0,
-   "var_giorno": -0.009433962264150941,
-   "percentile": 0.984214680347277,
+   "var_giorno": 0.0,
+   "percentile": 0.9833774083868531,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "REP.MC": {
    "nome": "Repsol",
@@ -37,11 +37,11 @@
    "costo_eur": 400.0,
    "data": "2026-12-08",
    "prezzo_eur": 25.950000762939453,
-   "var_giorno": -0.0170454114429216,
-   "percentile": 0.9930939226519337,
+   "var_giorno": 0.0,
+   "percentile": 0.9935776350585569,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "SPM.MI": {
    "nome": "Saipem",
@@ -49,23 +49,23 @@
    "costo_eur": 400.0,
    "data": "2026-12-08",
    "prezzo_eur": 4.938000202178955,
-   "var_giorno": -0.0046361144220797845,
-   "percentile": 0.9806629834254144,
+   "var_giorno": 0.0,
+   "percentile": 0.9811106913486967,
    "assente": 0,
    "isin": "IT0005495657",
-   "risultati": ""
+   "risultati": "2027-03-09"
   },
   "RNG": {
    "nome": "RingCentral, Inc. Class A Common Stock",
    "q": 5.541052450887914,
    "costo_eur": 400.0,
    "data": "2026-12-08",
-   "prezzo_eur": 63.10959521698861,
-   "var_giorno": 0.003882573834648184,
-   "percentile": null,
-   "assente": 1,
+   "prezzo_eur": 63.56167049881612,
+   "var_giorno": 0.007163336736246695,
+   "percentile": 0.9935776350585569,
+   "assente": 0,
    "isin": "US76680R2067",
-   "risultati": ""
+   "risultati": "2027-02-18"
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.608610567514678,
   "valore": 1940.6185804393194
  },
- "valore": 1892.7333591881247,
+ "valore": 1915.7113086915328,
  "nota": "",
- "valore_prec": 1901.5987871925013
+ "valore_prec": 1892.7333591881247
 }

@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-30",
- "ultima_data": "2026-12-15",
+ "ultima_data": "2026-12-16",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -13,59 +13,59 @@
    "costo_eur": 400.0,
    "data": "2026-12-03",
    "prezzo_eur": 14700.0,
-   "var_giorno": -0.009433962264150941,
-   "percentile": 0.9998181156784285,
+   "var_giorno": 0.0,
+   "percentile": 0.9998249299719888,
    "assente": 0,
    "isin": "BE0003604155",
-   "risultati": ""
+   "risultati": "2027-02-05"
   },
   "CLDT": {
    "nome": "Chatham Lodging Trust (REIT) Common Shares of Beneficial Int",
    "q": 27.149531600116102,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 14.139154597565508,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9992724627137141,
+   "prezzo_eur": 12.082200962991662,
+   "var_giorno": -0.14547925198639633,
+   "percentile": 0.9998249299719888,
    "assente": 0,
    "isin": "US16208T1025",
-   "risultati": ""
+   "risultati": "2027-02-24"
   },
   "CON": {
    "nome": "Concentra Group Holdings Parent, Inc. Common Stock",
    "q": 10.022786204594272,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 40.02525770181589,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9989086940705711,
+   "prezzo_eur": 39.40656455898631,
+   "var_giorno": -0.015457568004652922,
+   "percentile": 0.9989495798319328,
    "assente": 0,
    "isin": "US20603L1026",
-   "risultati": ""
+   "risultati": "2027-02-25"
   },
   "RPRX": {
    "nome": "Royalty Pharma plc Class A Ordinary Shares ",
    "q": 5.944357745750385,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 63.947327487612995,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9985449254274281,
+   "prezzo_eur": 62.22333212310313,
+   "var_giorno": -0.026959615549904226,
+   "percentile": 0.9985994397759104,
    "assente": 0,
    "isin": "GB00BMVP7Y09",
-   "risultati": ""
+   "risultati": "2027-02-10"
   },
   "PAGP": {
    "nome": "Plains GP Holdings, L.P. Class A Units representing Limited ",
    "q": 16.580905937248083,
    "costo_eur": 400.0,
    "data": "2026-12-03",
-   "prezzo_eur": 23.410121300749896,
-   "var_giorno": 0.003882573834648184,
-   "percentile": 0.9949072389959985,
+   "prezzo_eur": 22.81677110949673,
+   "var_giorno": -0.025345882818392673,
+   "percentile": 0.9940476190476191,
    "assente": 0,
    "isin": "US72651A2078",
-   "risultati": ""
+   "risultati": "2027-02-05"
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 15.229512804890271,
   "valore": 1893.4853549180782
  },
- "valore": 1952.150704865412,
+ "valore": 1870.0180191590675,
  "nota": "",
- "valore_prec": 1949.9414997390004
+ "valore_prec": 1952.150704865412
 }

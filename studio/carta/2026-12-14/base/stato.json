@@ -1,6 +1,6 @@
 {
  "inizio": "2026-12-14",
- "ultima_data": "2026-12-15",
+ "ultima_data": "2026-12-16",
  "cassa": 0.0,
  "capitale": 2000.0,
  "credito_minus": 0.0,
@@ -12,48 +12,48 @@
    "q": 1.2397458900517397,
    "costo_eur": 400.0,
    "data": "2026-12-15",
-   "prezzo_eur": 320.38823696638605,
-   "var_giorno": 0.0,
-   "percentile": 0.9850039463299132,
+   "prezzo_eur": 316.43284435527323,
+   "var_giorno": -0.01234562369881198,
+   "percentile": 0.9856441254250095,
    "assente": 0,
    "isin": "US56585A1025",
-   "risultati": ""
+   "risultati": "2027-02-02"
   },
   "IRDM": {
    "nome": "Iridium Communications Inc Common Stock",
    "q": 9.268473979232933,
    "costo_eur": 400.0,
    "data": "2026-12-15",
-   "prezzo_eur": 42.85495119153073,
-   "var_giorno": 0.0,
-   "percentile": 0.9930939226519337,
+   "prezzo_eur": 45.03872673884543,
+   "var_giorno": 0.05095736867263723,
+   "percentile": 0.9935776350585569,
    "assente": 0,
    "isin": "US46269C1027",
-   "risultati": ""
+   "risultati": "2027-02-11"
   },
   "ACHC": {
    "nome": "Acadia Healthcare Company, Inc. Common Stock",
    "q": 12.546914776507073,
    "costo_eur": 400.0,
    "data": "2026-12-15",
-   "prezzo_eur": 31.65718481994633,
-   "var_giorno": 0.0,
-   "percentile": 0.9930939226519337,
+   "prezzo_eur": 31.943479553295425,
+   "var_giorno": 0.009043594210206285,
+   "percentile": 0.9935776350585569,
    "assente": 0,
    "isin": "",
-   "risultati": ""
+   "risultati": "2027-02-24"
   },
   "RNG": {
    "nome": "RingCentral, Inc. Class A Common Stock",
    "q": 6.293813145755637,
    "costo_eur": 400.0,
    "data": "2026-12-15",
-   "prezzo_eur": 63.10959521698861,
-   "var_giorno": 0.0,
-   "percentile": null,
-   "assente": 1,
+   "prezzo_eur": 63.56167049881612,
+   "var_giorno": 0.007163336736246695,
+   "percentile": 0.9935776350585569,
+   "assente": 0,
    "isin": "US76680R2067",
-   "risultati": ""
+   "risultati": "2027-02-18"
   },
   "REP.MC": {
    "nome": "Repsol",
@@ -62,10 +62,10 @@
    "data": "2026-12-15",
    "prezzo_eur": 25.950000762939453,
    "var_giorno": 0.0,
-   "percentile": 0.9930939226519337,
+   "percentile": 0.9935776350585569,
    "assente": 0,
    "isin": "ES0173516115",
-   "risultati": ""
+   "risultati": "2027-02-18"
   }
  },
  "ordini": [],
@@ -73,7 +73,7 @@
   "q": 16.0379632480786,
   "valore": 1994.0000000000002
  },
- "valore": 1986.0,
+ "valore": 2007.7739780755344,
  "nota": "",
- "valore_prec": 2000.0
+ "valore_prec": 1986.0
 }
